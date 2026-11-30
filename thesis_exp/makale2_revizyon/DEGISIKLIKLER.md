@@ -346,3 +346,25 @@ Yorumlar: özet; akademik üslup; literatür karşılaştırma tablosu; hiperpar
 Uygulanmayan küçük bulgular raporda duruyor: sembol çakışmaları (Δ, τ, 𝒲/W), özetteki etkin hız tanımının kısalığı, Tablo III'teki Adam gecikmelerinin L × 1.66 modeli olması. Bunlar biçimsel; sayfa sınırı nedeniyle bırakıldı.
 
 10 sayfa, özet 197 kelime, uyarı yok; denetleyiciler 126/126 ve 120/120. PDF: `Latency-Aware_Phase_Optimization_v28.pdf`; ek belge güncellendi.
+
+## 26. tur (30 Kasım 2026): tasarım kuralı makaleye eklendi (v29)
+
+**Eklenenler**
+- §VI-C sonuna "A calibrated rule for the step count" paragrafı. Sayılar `tasarim_kurali/REPORT.md`'den (ön kayıt `ON_KAYIT.md`, kalibrasyon seed 12, sınama seed 13, 60 koşul): medyan kayıp %0.08, en kötü %2.74; sabit L = 48 ve L = 5'e göre +3.34 ve +2.72 puan; W > 0'da kapalı forma göre +1.97 puan; eşli GA'lar sıfırın üstünde.
+- Katkı 2'ye bir cümle; tasarım önerilerine §VI-C'ye başvuru.
+- Ek belgeye S3 bölümü: tam gecikme değerlendirmesinin sayıları ve kuralın tam tanımı (R_0, R_floor, ψ, Ψ̄, T_0, L kümesi, sınama ızgarası, GA'lar). Eski S3 → S4.
+
+**10 sayfaya sığdırmak için**
+- §V-D'deki tam gecikme sayıları ek belgeye taşındı.
+- §V-D'den 126 iddialık denetim cümlesi çıkarıldı.
+- §V-C'deki statik küme değerleri yalnızca Tablo II dipnotunda bırakıldı.
+- Armijo oranının senaryo başına aralığı ek belgeye taşındı.
+- Sonuçtaki OFDM cümlesi kısaltıldı ("held at 20 MHz but rarely at 50–100 MHz"); ayrıntısı ek belgede.
+- Tablo I `\scriptsize` yapıldı.
+
+**Kontrol**
+- 10 sayfa; özet 197 kelime; hata, taşan satır ve tanımsız başvuru yok.
+- Denetleyiciler 126/126 ve 120/120.
+- v28'e göre eklenen ve kaybolan bütün sayılar tek tek açıklandı.
+
+PDF: `Latency-Aware_Phase_Optimization_v29.pdf`. GitHub paketi yeniden kuruldu (185 dosya) ve web yüklemesi için 3 parçaya bölündü (67 / 72 / 46 dosya). Üç parça birleştirilince Tablo III–V birebir üretiliyor.

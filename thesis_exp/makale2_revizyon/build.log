@@ -71,9 +71,9 @@ For additional information on amsmath, use the `?' option.
 Underfull \hbox (badness 1365) in paragraph at lines 30--30
 \T1/ptm/m/n/8 ics En-gi-neer-ing, Düzce Uni-ver-sity, Düzce, Türkiye (e-mail: s
 edasavas-
-(./sections/section_01_introduction.tex)
-(./sections/section_02_related_work.tex [1{/var/lib/texmf/fonts/map/pdftex/updm
-ap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+(./sections/section_01_introduction.tex [1{/var/lib/texmf/fonts/map/pdftex/updm
+ap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}])
+(./sections/section_02_related_work.tex
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd))
 (./sections/section_03_system_model.tex)
@@ -86,12 +86,14 @@ Underfull \hbox (badness 1418) in paragraph at lines 5--6
 \OMS/cmsy/m/n/10 f\OT1/cmr/bx/n/10 F\OML/cmm/m/it/10 ; \OT1/cmr/bx/n/10 g[]\OT1
 /cmr/m/n/10 (0)\OML/cmm/m/it/10 ; \OT1/cmr/bx/n/10 h[]\OT1/cmr/m/n/10 (0)\OMS/c
 msy/m/n/10 g$\T1/ptm/m/n/10 , re-turn the phase $[][]$, and need the
-[3 <./figures/fig_scenario.pdf>]) (./sections/section_05_methodology.tex
-[4]) (./sections/section_06_results.tex [5] (./tables/tab_aging.tex) [6 <./figu
-res/fig_aging.pdf> <./figures/fig_intrinsic_optimum.pdf>]
-(./tables/tab_speeds.tex) (./tables/tab_tracking.tex) [7 <./figures/fig_step_sc
-aling.pdf>]) (./sections/section_07_conclusion.tex [8])
-(./mobility_paper_ieee.bbl [9 <./figures/fig_equal_step_vs_ms.pdf>]
+
+Underfull \vbox (badness 3803) has occurred while \output is active [3 <./figur
+es/fig_scenario.pdf>]) (./sections/section_05_methodology.tex [4])
+(./sections/section_06_results.tex [5] (./tables/tab_aging.tex) [6 <./figures/f
+ig_aging.pdf> <./figures/fig_intrinsic_optimum.pdf>] (./tables/tab_speeds.tex)
+[7 <./figures/fig_step_scaling.pdf>] (./tables/tab_tracking.tex))
+(./sections/section_07_conclusion.tex [8]) (./mobility_paper_ieee.bbl [9 <./fig
+ures/fig_equal_step_vs_ms.pdf>]
 Underfull \hbox (badness 5217) in paragraph at lines 222--226
 []\T1/ptm/m/n/8 C. B. Peel, B. M. Hochwald, and A. L. Swindle-hurst, ``A
 ) [10] (./mobility_paper_ieee.aux) )
@@ -118,7 +120,7 @@ msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/share/texliv
 e/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fo
 nts/type1/urw/times/utmri8a.pfb>
-Output written on mobility_paper_ieee.pdf (10 pages, 469621 bytes).
+Output written on mobility_paper_ieee.pdf (10 pages, 470911 bytes).
 Transcript written on mobility_paper_ieee.log.
 This is BibTeX, Version 0.99d (TeX Live 2023/Debian)
 The top-level auxiliary file: mobility_paper_ieee.aux
@@ -202,9 +204,9 @@ For additional information on amsmath, use the `?' option.
 Underfull \hbox (badness 1365) in paragraph at lines 30--30
 \T1/ptm/m/n/8 ics En-gi-neer-ing, Düzce Uni-ver-sity, Düzce, Türkiye (e-mail: s
 edasavas-
-(./sections/section_01_introduction.tex)
-(./sections/section_02_related_work.tex [1{/var/lib/texmf/fonts/map/pdftex/updm
-ap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+(./sections/section_01_introduction.tex [1{/var/lib/texmf/fonts/map/pdftex/updm
+ap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}])
+(./sections/section_02_related_work.tex
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd))
 (./sections/section_03_system_model.tex)
@@ -217,12 +219,14 @@ Underfull \hbox (badness 1418) in paragraph at lines 5--6
 \OMS/cmsy/m/n/10 f\OT1/cmr/bx/n/10 F\OML/cmm/m/it/10 ; \OT1/cmr/bx/n/10 g[]\OT1
 /cmr/m/n/10 (0)\OML/cmm/m/it/10 ; \OT1/cmr/bx/n/10 h[]\OT1/cmr/m/n/10 (0)\OMS/c
 msy/m/n/10 g$\T1/ptm/m/n/10 , re-turn the phase $[][]$, and need the
-[3 <./figures/fig_scenario.pdf>]) (./sections/section_05_methodology.tex
-[4]) (./sections/section_06_results.tex [5] (./tables/tab_aging.tex) [6 <./figu
-res/fig_aging.pdf> <./figures/fig_intrinsic_optimum.pdf>]
-(./tables/tab_speeds.tex) (./tables/tab_tracking.tex) [7 <./figures/fig_step_sc
-aling.pdf>]) (./sections/section_07_conclusion.tex [8])
-(./mobility_paper_ieee.bbl [9 <./figures/fig_equal_step_vs_ms.pdf>]
+
+Underfull \vbox (badness 3803) has occurred while \output is active [3 <./figur
+es/fig_scenario.pdf>]) (./sections/section_05_methodology.tex [4])
+(./sections/section_06_results.tex [5] (./tables/tab_aging.tex) [6 <./figures/f
+ig_aging.pdf> <./figures/fig_intrinsic_optimum.pdf>] (./tables/tab_speeds.tex)
+[7 <./figures/fig_step_scaling.pdf>] (./tables/tab_tracking.tex))
+(./sections/section_07_conclusion.tex [8]) (./mobility_paper_ieee.bbl [9 <./fig
+ures/fig_equal_step_vs_ms.pdf>]
 Underfull \hbox (badness 5217) in paragraph at lines 222--226
 []\T1/ptm/m/n/8 C. B. Peel, B. M. Hochwald, and A. L. Swindle-hurst, ``A
 ) [10] (./mobility_paper_ieee.aux) )
@@ -249,7 +253,7 @@ msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/share/texliv
 e/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fo
 nts/type1/urw/times/utmri8a.pfb>
-Output written on mobility_paper_ieee.pdf (10 pages, 469621 bytes).
+Output written on mobility_paper_ieee.pdf (10 pages, 470911 bytes).
 Transcript written on mobility_paper_ieee.log.
 This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex)
  restricted \write18 enabled.
@@ -324,9 +328,9 @@ For additional information on amsmath, use the `?' option.
 Underfull \hbox (badness 1365) in paragraph at lines 30--30
 \T1/ptm/m/n/8 ics En-gi-neer-ing, Düzce Uni-ver-sity, Düzce, Türkiye (e-mail: s
 edasavas-
-(./sections/section_01_introduction.tex)
-(./sections/section_02_related_work.tex [1{/var/lib/texmf/fonts/map/pdftex/updm
-ap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+(./sections/section_01_introduction.tex [1{/var/lib/texmf/fonts/map/pdftex/updm
+ap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}])
+(./sections/section_02_related_work.tex
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd))
 (./sections/section_03_system_model.tex)
@@ -339,12 +343,14 @@ Underfull \hbox (badness 1418) in paragraph at lines 5--6
 \OMS/cmsy/m/n/10 f\OT1/cmr/bx/n/10 F\OML/cmm/m/it/10 ; \OT1/cmr/bx/n/10 g[]\OT1
 /cmr/m/n/10 (0)\OML/cmm/m/it/10 ; \OT1/cmr/bx/n/10 h[]\OT1/cmr/m/n/10 (0)\OMS/c
 msy/m/n/10 g$\T1/ptm/m/n/10 , re-turn the phase $[][]$, and need the
-[3 <./figures/fig_scenario.pdf>]) (./sections/section_05_methodology.tex
-[4]) (./sections/section_06_results.tex [5] (./tables/tab_aging.tex) [6 <./figu
-res/fig_aging.pdf> <./figures/fig_intrinsic_optimum.pdf>]
-(./tables/tab_speeds.tex) (./tables/tab_tracking.tex) [7 <./figures/fig_step_sc
-aling.pdf>]) (./sections/section_07_conclusion.tex [8])
-(./mobility_paper_ieee.bbl [9 <./figures/fig_equal_step_vs_ms.pdf>]
+
+Underfull \vbox (badness 3803) has occurred while \output is active [3 <./figur
+es/fig_scenario.pdf>]) (./sections/section_05_methodology.tex [4])
+(./sections/section_06_results.tex [5] (./tables/tab_aging.tex) [6 <./figures/f
+ig_aging.pdf> <./figures/fig_intrinsic_optimum.pdf>] (./tables/tab_speeds.tex)
+[7 <./figures/fig_step_scaling.pdf>] (./tables/tab_tracking.tex))
+(./sections/section_07_conclusion.tex [8]) (./mobility_paper_ieee.bbl [9 <./fig
+ures/fig_equal_step_vs_ms.pdf>]
 Underfull \hbox (badness 5217) in paragraph at lines 222--226
 []\T1/ptm/m/n/8 C. B. Peel, B. M. Hochwald, and A. L. Swindle-hurst, ``A
 ) [10] (./mobility_paper_ieee.aux) )
@@ -371,7 +377,7 @@ msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/share/texliv
 e/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fo
 nts/type1/urw/times/utmri8a.pfb>
-Output written on mobility_paper_ieee.pdf (10 pages, 469621 bytes).
+Output written on mobility_paper_ieee.pdf (10 pages, 470911 bytes).
 Transcript written on mobility_paper_ieee.log.
 This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex)
  restricted \write18 enabled.
@@ -446,9 +452,9 @@ For additional information on amsmath, use the `?' option.
 Underfull \hbox (badness 1365) in paragraph at lines 30--30
 \T1/ptm/m/n/8 ics En-gi-neer-ing, Düzce Uni-ver-sity, Düzce, Türkiye (e-mail: s
 edasavas-
-(./sections/section_01_introduction.tex)
-(./sections/section_02_related_work.tex [1{/var/lib/texmf/fonts/map/pdftex/updm
-ap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+(./sections/section_01_introduction.tex [1{/var/lib/texmf/fonts/map/pdftex/updm
+ap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}])
+(./sections/section_02_related_work.tex
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd))
 (./sections/section_03_system_model.tex)
@@ -461,12 +467,14 @@ Underfull \hbox (badness 1418) in paragraph at lines 5--6
 \OMS/cmsy/m/n/10 f\OT1/cmr/bx/n/10 F\OML/cmm/m/it/10 ; \OT1/cmr/bx/n/10 g[]\OT1
 /cmr/m/n/10 (0)\OML/cmm/m/it/10 ; \OT1/cmr/bx/n/10 h[]\OT1/cmr/m/n/10 (0)\OMS/c
 msy/m/n/10 g$\T1/ptm/m/n/10 , re-turn the phase $[][]$, and need the
-[3 <./figures/fig_scenario.pdf>]) (./sections/section_05_methodology.tex
-[4]) (./sections/section_06_results.tex [5] (./tables/tab_aging.tex) [6 <./figu
-res/fig_aging.pdf> <./figures/fig_intrinsic_optimum.pdf>]
-(./tables/tab_speeds.tex) (./tables/tab_tracking.tex) [7 <./figures/fig_step_sc
-aling.pdf>]) (./sections/section_07_conclusion.tex [8])
-(./mobility_paper_ieee.bbl [9 <./figures/fig_equal_step_vs_ms.pdf>]
+
+Underfull \vbox (badness 3803) has occurred while \output is active [3 <./figur
+es/fig_scenario.pdf>]) (./sections/section_05_methodology.tex [4])
+(./sections/section_06_results.tex [5] (./tables/tab_aging.tex) [6 <./figures/f
+ig_aging.pdf> <./figures/fig_intrinsic_optimum.pdf>] (./tables/tab_speeds.tex)
+[7 <./figures/fig_step_scaling.pdf>] (./tables/tab_tracking.tex))
+(./sections/section_07_conclusion.tex [8]) (./mobility_paper_ieee.bbl [9 <./fig
+ures/fig_equal_step_vs_ms.pdf>]
 Underfull \hbox (badness 5217) in paragraph at lines 222--226
 []\T1/ptm/m/n/8 C. B. Peel, B. M. Hochwald, and A. L. Swindle-hurst, ``A
 ) [10] (./mobility_paper_ieee.aux) )
@@ -493,5 +501,5 @@ msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/share/texliv
 e/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fo
 nts/type1/urw/times/utmri8a.pfb>
-Output written on mobility_paper_ieee.pdf (10 pages, 469621 bytes).
+Output written on mobility_paper_ieee.pdf (10 pages, 470911 bytes).
 Transcript written on mobility_paper_ieee.log.

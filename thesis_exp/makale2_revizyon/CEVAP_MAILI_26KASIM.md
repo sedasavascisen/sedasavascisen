@@ -11,11 +11,11 @@ Güzel sözleriniz ve önerileriniz için teşekkür ederim. Önerilerinizin hep
 - **Öğrenme tabanlı algoritmanın girdileri:** Yöntem bölümüne girdileri ve modelin yapısını açıkça yazdım.
 - **Adam'ın işlem süresi:** Farklı değerler, farklı ölçüm oturumlarından geliyordu. Hangi değerin nereden geldiğini ve nerede kullanıldığını metinde açıkça belirttim; sonuçlar hangi değer kullanılırsa kullanılsın aynı kalıyor.
 
-Bunların yanında makaleyi olası hakem itirazlarına karşı da gözden geçirdim. Teorik katkının kapsamını netleştirdim, tezde yapılmış iki sağlamlık kontrolünü ekledim ve ölçüm ayrıntılarını ek belgeye taşıdım. Ayrıca bütün kaynakları ve makalenin kendi içindeki tutarlılığını kontrol ettim.
+Bunların yanında makaleyi olası hakem itirazlarına karşı da gözden geçirdim. Uyarlanabilir yöntemi daha da öne çıkarmak için tezdeki tasarım kuralını da ekledim: tek bir hızda kalibre edilen kural, ön kayıtlı ve bağımsız bir sınamada (60 koşul) en iyi adım sayısına göre medyan yalnızca %0.08 kaybettiriyor. Teorik katkının kapsamını netleştirdim, tezde yapılmış iki sağlamlık kontrolünü ekledim ve ölçüm ayrıntılarını ek belgeye taşıdım. Ayrıca bütün kaynakları ve makalenin kendi içindeki tutarlılığını kontrol ettim.
 
 Görüşlerinizi bekliyorum.
 
 Saygılarımla,
 Seda
 
-Ekler: Latency-Aware_Phase_Optimization_v28.pdf, supplementary.pdf
+Ekler: Latency-Aware_Phase_Optimization_v29.pdf, supplementary.pdf

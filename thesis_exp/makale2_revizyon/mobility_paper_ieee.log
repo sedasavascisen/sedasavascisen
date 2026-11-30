@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.3)  26 NOV 2026 08:13
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.11.30)  30 NOV 2026 13:34
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -478,12 +478,12 @@ Underfull \hbox (badness 1365) in paragraph at lines 30--30
 edasavas-
  []
 
-(./sections/section_01_introduction.tex)
-(./sections/section_02_related_work.tex [1{/var/lib/texmf/fonts/map/pdftex/updm
+(./sections/section_01_introduction.tex [1{/var/lib/texmf/fonts/map/pdftex/updm
 ap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}
 
 
-]
+])
+(./sections/section_02_related_work.tex
 LaTeX Font Info:    Trying to load font information for U+msa on input line 6.
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
@@ -514,36 +514,39 @@ Underfull \hbox (badness 1418) in paragraph at lines 5--6
 msy/m/n/10 g$\T1/ptm/m/n/10 , re-turn the phase $[][]$, and need the
  []
 
-[3 <./figures/fig_scenario.pdf>]) (./sections/section_05_methodology.tex
-[4]) (./sections/section_06_results.tex [5] (./tables/tab_aging.tex)
-<figures/fig_aging.pdf, id=392, 258.30125pt x 204.98117pt>
+
+Underfull \vbox (badness 3803) has occurred while \output is active []
+
+ [3 <./figures/fig_scenario.pdf>]) (./sections/section_05_methodology.tex [4])
+(./sections/section_06_results.tex [5] (./tables/tab_aging.tex)
+<figures/fig_aging.pdf, id=385, 258.30125pt x 204.98117pt>
 File: figures/fig_aging.pdf Graphic file (type pdf)
 <use figures/fig_aging.pdf>
 Package pdftex.def Info: figures/fig_aging.pdf  used on input line 22.
 (pdftex.def)             Requested size: 231.83954pt x 183.98401pt.
-<figures/fig_intrinsic_optimum.pdf, id=395, 240.92982pt x 168.62009pt>
+<figures/fig_intrinsic_optimum.pdf, id=388, 240.92982pt x 168.62009pt>
 File: figures/fig_intrinsic_optimum.pdf Graphic file (type pdf)
 <use figures/fig_intrinsic_optimum.pdf>
 Package pdftex.def Info: figures/fig_intrinsic_optimum.pdf  used on input line 
 35.
 (pdftex.def)             Requested size: 231.83954pt x 162.26195pt.
  [6 <./figures/fig_aging.pdf> <./figures/fig_intrinsic_optimum.pdf>]
-<figures/fig_step_scaling.pdf, id=460, 256.19157pt x 142.04881pt>
+<figures/fig_step_scaling.pdf, id=455, 256.19157pt x 142.04881pt>
 File: figures/fig_step_scaling.pdf Graphic file (type pdf)
 <use figures/fig_step_scaling.pdf>
-Package pdftex.def Info: figures/fig_step_scaling.pdf  used on input line 50.
+Package pdftex.def Info: figures/fig_step_scaling.pdf  used on input line 52.
 (pdftex.def)             Requested size: 252.0pt x 139.72491pt.
-
-(./tables/tab_speeds.tex) (./tables/tab_tracking.tex) [7 <./figures/fig_step_sc
-aling.pdf>]
-<figures/fig_equal_step_vs_ms.pdf, id=532, 505.61937pt x 170.35645pt>
+ (./tables/tab_speeds.tex)
+[7 <./figures/fig_step_scaling.pdf>] (./tables/tab_tracking.tex)
+<figures/fig_equal_step_vs_ms.pdf, id=527, 505.61937pt x 170.35645pt>
 File: figures/fig_equal_step_vs_ms.pdf Graphic file (type pdf)
 <use figures/fig_equal_step_vs_ms.pdf>
 Package pdftex.def Info: figures/fig_equal_step_vs_ms.pdf  used on input line 9
-3.
+5.
 (pdftex.def)             Requested size: 516.0pt x 173.87303pt.
-) (./sections/section_07_conclusion.tex [8])
-(./mobility_paper_ieee.bbl [9 <./figures/fig_equal_step_vs_ms.pdf>]
+)
+(./sections/section_07_conclusion.tex [8]) (./mobility_paper_ieee.bbl [9 <./fig
+ures/fig_equal_step_vs_ms.pdf>]
 Underfull \hbox (badness 5217) in paragraph at lines 222--226
 []\T1/ptm/m/n/8 C. B. Peel, B. M. Hochwald, and A. L. Swindle-hurst, ``A
  []
@@ -558,12 +561,12 @@ Package rerunfilecheck Info: File `mobility_paper_ieee.out' has not changed.
  ) 
 Here is how much of TeX's memory you used:
  11720 strings out of 476106
- 181756 string characters out of 5793933
- 1954975 words of memory out of 5000000
+ 181756 string characters out of 5793932
+ 1956975 words of memory out of 5000000
  33419 multiletter control sequences out of 15000+600000
  679381 words of font info for 163 fonts, out of 8000000 for 9000
  59 hyphenation exceptions out of 8191
- 75i,12n,79p,1710b,591s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,12n,79p,1617b,591s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texl
@@ -586,10 +589,10 @@ ype1/public/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/ty
 pe1/urw/times/utmb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/u
 tmbi8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on mobility_paper_ieee.pdf (10 pages, 469621 bytes).
+Output written on mobility_paper_ieee.pdf (10 pages, 470911 bytes).
 PDF statistics:
- 716 PDF objects out of 1000 (max. 8388607)
- 565 compressed objects within 6 object streams
+ 712 PDF objects out of 1000 (max. 8388607)
+ 561 compressed objects within 6 object streams
  118 named destinations out of 1000 (max. 500000)
  258 words of extra memory for PDF output out of 10000 (max. 10000000)
 

@@ -1,34 +1,42 @@
-# Kodları GitHub'a yükleme adımları
+# Kodları GitHub'a yükleme (web arayüzüyle, 100 dosya sınırına göre)
 
-Makalede verilen adres: **https://github.com/sedasavascisen/ris-latency-mobility**
+Depo adresi (makalede geçen): **https://github.com/sedasavascisen/ris-latency-mobility**
 
-Yüklenecek paket `ris-latency-mobility.zip` (179 dosya, açılınca yaklaşık 18 MB). Paket, makalenin son hâlinin (v28) dayandığı kodu ve kayıtlı sonuçları içeriyor:
-- simülasyon paketi;
-- ana deney betikleri ve sonuçları;
-- tablo ve şekil üreticileri;
-- revizyon kontrolleri;
-- İngilizce README.
+GitHub'ın web arayüzü tek seferde en fazla 100 dosya kabul ediyor. Paket 185 dosya; bu yüzden üç parçaya bölündü. Her parça 100 dosyanın altında:
 
-**Sınandı:** paket boş bir klasörde açılıp çalıştırıldığında Tablo III, IV ve V makaledekilerle birebir aynı çıkıyor ve beş şekil üretiliyor.
+| Dosya | İçerik | Dosya sayısı |
+| --- | --- | --- |
+| `parti1.zip` | README, LICENSE, requirements, .gitignore, `ris_mu/`, `scripts/`, `paper/` | 67 |
+| `parti2.zip` | `results/` ve `thesis_exp/` (p4 hariç) | 72 |
+| `parti3.zip` | `thesis_exp/p4/` | 46 |
 
-## Adım 0: Hazırlık (bir kez)
+Üç parça birleştirilip sınandı: tablolar makaledekilerle birebir aynı çıkıyor. Pakette `__pycache__`, `.ipynb_checkpoints`, şifre, API anahtarı ya da kişisel not yok.
 
-1. Bilgisayarında Git kurulu olsun: `git --version`.
-2. GitHub hesabına giriş yap. Komut satırından yükleme için ya GitHub Desktop'ı ya da bir "personal access token"ı kullanman gerekir. GitHub artık şifreyle push kabul etmiyor.
+## Adımlar
 
-## Adım 1: Depo var mı kontrol et
+1. **Depoyu hazırla.**
+   - **Depo yoksa:** GitHub'da **+ → New repository**; ad `ris-latency-mobility`, **Public**; README, .gitignore ve lisans ekleme. **Create repository**.
+   - **Depo varsa ve içinde eski dosyalar varsa:** önce eskileri sil. Web arayüzünde klasör silmek zahmetli; en kolayı depoyu **Settings → Delete this repository** ile silip yukarıdaki gibi yeniden oluşturmak.
+2. Üç zip'i bilgisayarında aç. `parti1`, `parti2` ve `parti3` klasörleri çıkar.
+3. **Parti 1:**
+   - Depo sayfasında **Add file → Upload files**.
+   - `parti1` klasörünün **içindekileri** (klasörün kendisini değil) sürükle bırak.
+   - Alttaki **Commit changes**'e bas.
+4. **Parti 2 ve 3:** aynı şekilde, sırayla `parti2` ve `parti3` klasörlerinin içindekileri yükle.
+5. **Gizli dosya:** `.gitignore` bazı işletim sistemlerinde görünmez ve sürüklemeye girmeyebilir. Yükleme sonrasında depoda yoksa **Add file → Create new file** ile `.gitignore` adlı bir dosya oluşturup içine şunu yaz:
+   ```
+   __pycache__/
+   *.pyc
+   data_sumiso/
+   results/*.pt
+   ```
+6. **Kontrol:** depo ana sayfasında README görünmeli ve `paper/`, `scripts/`, `results/`, `ris_mu/`, `thesis_exp/` klasörleri olmalı. `thesis_exp/` içinde `p4/`, `juri/`, `genis_bant/`, `infra/`, `denetim_log/`, `makale2_revizyon/` ve `tasarim_kurali/` bulunmalı.
 
-Tarayıcıda https://github.com/sedasavascisen/ris-latency-mobility adresini aç.
-- **Sayfa açılmıyorsa (404):** depo yok, Adım 2A.
-- **Depo var ve içinde eski dosyalar varsa:** Adım 2B.
+İsteğe bağlı: **Releases → Create a new release** ile `v1.0-twc-submission` etiketi; Zenodo bağlantısıyla kalıcı DOI.
 
-## Adım 2A: Depo yoksa, yeni depo
+## Komut satırıyla (alternatif, tek seferde)
 
-1. GitHub'da sağ üstte **+** → **New repository**.
-2. Ad: `ris-latency-mobility`. **Public** seç. README, .gitignore ve lisans **ekleme** (paketin içinde zaten var).
-3. **Create repository**'ye bas.
-4. Bilgisayarında zip'i aç ve terminalde:
-
+`ris-latency-mobility.zip` dosyasını açıp:
 ```bash
 cd ris-latency-mobility
 git init -b main
@@ -38,39 +46,6 @@ git remote add origin https://github.com/sedasavascisen/ris-latency-mobility.git
 git push -u origin main
 ```
 
-## Adım 2B: Depo varsa, eski içeriği güncelle
+## Not
 
-```bash
-git clone https://github.com/sedasavascisen/ris-latency-mobility.git eski_depo
-```
-
-Sonra `eski_depo` klasöründe `.git` klasörü **dışındaki** her şeyi sil ve yerine zip'ten çıkan `ris-latency-mobility` klasörünün içeriğini kopyala. Gizli dosyalar dahil: `.gitignore`. Ardından:
-
-```bash
-cd eski_depo
-git add -A
-git commit -m "Update for the revised manuscript (v28): revision checks, corrected Table V, new README"
-git push
-```
-
-`git add -A` silinen eski dosyaları da kaydeder. Örneğin makalede artık olmayan CNN–LSTM dosyaları depodan da kalkar.
-
-## Adım 3: Kontrol
-
-- GitHub sayfasında README'nin göründüğünü ve `paper/`, `scripts/`, `results/`, `ris_mu/`, `thesis_exp/` klasörlerinin geldiğini kontrol et.
-- İsteğe bağlı: sağ menüden **Releases → Create a new release**, etiket `v1.0-twc-submission`. Gönderim anındaki sürüm sabitlenir.
-- İsteğe bağlı: depoyu Zenodo'ya bağlarsan kalıcı bir DOI alırsın; hakemler bunu sever.
-
-## Dikkat edilecekler
-
-- **Öğrenilen modelin ağırlıkları** (`mumiso_eqstep_L*.pt`) pakette yok. README bunların istek üzerine verileceğini söylüyor. Ağırlık arşivini (`ris_mu_agirliklar_2026-10-27.tar.gz`) bulursan depoya değil, bir GitHub Release'e ek dosya olarak yükle.
-- **Pakette olmayanlar:** kaynak PDF'leri, tezin Türkçe notları, Makale 1'e ait dosyalar ve bu oturumun kayıtları. Kişisel bilgi ve mutlak dosya yolu taraması temiz.
-- Makaleyi gönderirken **Data and Code Availability** bölümündeki adres bu depoyu gösteriyor; depo herkese açık (public) olmalı.
-
-## Paketi yeniden üretmek
-
-Paket, tez deposundan tek komutla yeniden kurulur:
-
-```bash
-python3 thesis_exp/github_release/build_release.py
-```
+Öğrenilen modelin ağırlıkları pakette yok; README bunların istek üzerine verileceğini söylüyor.
