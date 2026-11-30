@@ -11,3 +11,4 @@ data_site/
 logs_partial/
 audit/raw/data/
 audit/raw/step8_abs_err_deg.npz
+thesis_exp/github_release/ris-latency-mobility/

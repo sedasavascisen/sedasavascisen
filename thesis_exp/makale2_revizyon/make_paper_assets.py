@@ -636,7 +636,7 @@ lines += [r"\bottomrule", r"\end{tabular}"]
 # ------------------------------------------------------ standardised speeds
 spd = load("mumiso_standard_speeds.json")
 SRC = {"3": r"3GPP~\cite{3gpp_tr38913}", "5.4": "ours", "10": r"ITU~\cite{itu_m2410}",
-       "18": r"ITU, veh.", "30": r"ITU, urban"}
+       "18": r"ours, ITU veh.", "30": r"ITU, urban"}
 lines = [r"\begin{tabular}{rlrrlrr}", r"\toprule",
          r"km/h & Source & $T_c$ (ms) & $x$ & $L^\star$ & $L{=}48$ & $\Delta$ \\", r"\midrule"]
 for k, v in sorted(spd["speeds"].items(), key=lambda kv: float(kv[0])):
