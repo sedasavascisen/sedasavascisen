@@ -37,6 +37,7 @@ REVISION = [
      ["raw/timing.json", "raw/timing2.json", "raw/timing3.json", "raw/arms.json", "raw/s1b.json", "raw/s3_s1.json",
       "raw/s4_s2.json", "raw/s4_s2_summary.json", "raw/s4_sanity.json"]),
     ("thesis_exp/genis_bant", ["wb.py", "run.py", "g4.py", "sens200.py"], "raw/*.json"),
+    ("thesis_exp/tasarim_kurali", ["rule.py", "calibrate.py", "validate.py", "ON_KAYIT.md"], "raw/*.json"),
     ("thesis_exp/makale2_revizyon/veri_bolme", "*.py", ["veri_bolme.json", "saglamlik_900.json"]),
 ]
 
