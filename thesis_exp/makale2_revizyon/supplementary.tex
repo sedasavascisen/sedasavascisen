@@ -18,7 +18,7 @@ All latencies are wall-clock times for one scenario on an Intel Xeon CPU at 2.1~
 \end{itemize}
 
 \section*{S2. Sources of the additional checks}
-The operation-count check of Section~VI-C (11{,}008 real floating-point operations per rate evaluation, calibrated to one Adam step) and the Clarke-channel check of Section~VI-D were run in a separate session with their own latency measurements, and the calibrated step-count rule of Section~VI-C was pre-registered before its test (calibration seed 12, test seed 13, 400 scenarios, latencies of the one-thread re-measurement); their scripts and raw outputs are in the code repository listed in the paper.
+The operation-count check of Section~VI-C (11{,}008 real floating-point operations per rate evaluation, calibrated to one Adam step) and the Clarke-channel check of Section~VI-D were run in a separate session with their own latency measurements, and the calibrated step-count rule of Section~VI-C was pre-registered before its test (calibration seed 12, test seed 13, 400 scenarios, latencies of the one-thread re-measurement); their scripts and raw outputs are available from the authors on request, while those of the calibrated rule are in the code repository listed in the paper.
 \section*{S3. Exact-latency evaluation and the calibrated step-count rule}
 \begin{itemize}
 \item \emph{Exact latency.} Effective rates are interpolated on a time grid. Evaluating at the exact latency instead changes Table~III by at most 0.006~b/s/Hz within the reliable horizon (0.008 and 0.037 beyond it) and the Adam sweep of Fig.~3 by at most 0.027; the optimum stays at 4--6 steps and the cost of $L=48$ becomes 14.2\%.
@@ -30,5 +30,5 @@ The operation-count check of Section~VI-C (11{,}008 real floating-point operatio
 \item \emph{Compiled coordinate descent.} Compiling only coordinate descent (same algorithm, 62--63 times faster) lets it overtake Python Adam by 0.514~b/s/Hz at 1.5~m/s and 0.602~b/s/Hz at 10~km/h. If all methods are sped up equally, by any factor from 1 to 1000, tuned Adam stays ahead of tuned coordinate descent (difference $-1.43$ to $-0.12$~b/s/Hz); this equal-speed-up analysis was not pre-registered.
 \item \emph{OFDM.} With one phase vector for all subcarriers, the interior optimum held for center-frequency optimization at 20~MHz; at 50--100~MHz, 48 steps were significantly worse than the optimum in only 3 of 16 configurations.
 \end{itemize}
-Scripts and raw outputs of these checks are in the code repository listed in the paper.
+Scripts and raw outputs of these checks are available from the authors on request.
 \end{document}
