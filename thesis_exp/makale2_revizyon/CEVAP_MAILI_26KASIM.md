@@ -9,7 +9,7 @@ Güzel sözleriniz ve önerileriniz için teşekkür ederim. Önerilerinizin hep
 - **Literatür tablosu:** On dört çalışmayla bizim çalışmamızı karşılaştıran bir tablo ekledim (Tablo I).
 - **Hiperparametre tablosu:** Bütün yöntemlerin ayarlarını, optimum iterasyon sayılarını ve hesaplama sürelerini tek bir tabloda verdim (Tablo II).
 - **Öğrenme tabanlı algoritmanın girdileri:** Yöntem bölümüne girdileri ve modelin yapısını açıkça yazdım.
-- **Adam'ın işlem süresi:** Farklı değerler, farklı ölçüm oturumlarından geliyordu. Hangi değerin nereden geldiğini ve nerede kullanıldığını metinde açıkça belirttim; sonuçlar hangi değer kullanılırsa kullanılsın aynı kalıyor.
+- **Adam'ın işlem süresi:** Farklı değerler, farklı ölçüm oturumlarından geliyordu. Hangi değerin nereden geldiğini ve nerede kullanıldığını metinde açıkça belirttim; optimum adım sayısı ve 48 adımın maliyeti, eskime kümesindeki iki değerden hangisi kullanılırsa kullanılsın değişmiyor.
 
 Bunların yanında makaleyi olası hakem itirazlarına karşı da gözden geçirdim. Uyarlanabilir yöntemi daha da öne çıkarmak için tezdeki tasarım kuralını da ekledim: tek bir hızda kalibre edilen kural, ön kayıtlı ve bağımsız bir sınamada (60 koşul) en iyi adım sayısına göre medyan yalnızca %0.08 kaybettiriyor. Teorik katkının kapsamını netleştirdim, tezde yapılmış iki sağlamlık kontrolünü ekledim ve ölçüm ayrıntılarını ek belgeye taşıdım. Ayrıca bütün kaynakları ve makalenin kendi içindeki tutarlılığını kontrol ettim.
 
