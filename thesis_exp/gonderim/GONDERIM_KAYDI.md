@@ -4,7 +4,8 @@
 - Başlık: Latency-Aware Phase Optimization for Reconfigurable Intelligent Surfaces Serving Mobile Users
 - Gönderim tarihi: 1 Aralık 2026 (portal PDF'i: 01 Dec 2026 06:28 EST, Atypon ReX)
 - Submission ID: e708ff38-3b85-4e17-969b-2177b0878a21
-- Manuscript numarası (TWC-…): onay e-postası gelince eklenecek
+- Portal onay e-postası alındı (1 Aralık 2026): dosya editör ofisine iletiliyor.
+- Manuscript ID (TWC-…): ScholarOne e-postasıyla birkaç gün içinde gelecek; gelince eklenecek
 - Yüklenen dosyalar: Main_Manuscript_LaTeX_v32.zip, Latency-Aware_Phase_Optimization_v32.pdf (10 sayfa),
   supplementary.pdf (1 sayfa), Cover_Letter.pdf
 - Portal PDF'i (14 sayfa) kontrol edildi: s. 4–13 metni v32 ile aynı, s. 14 supplementary ile aynı;
