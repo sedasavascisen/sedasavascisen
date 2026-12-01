@@ -395,3 +395,7 @@ K6 (xL* ≤ 0.17, türetilmiş değer) değiştirilmedi: doğru ve Önerme 1'in 
 - LaTeX arşivi v31'i ve ek belgeyi birebir üretiyor.
 - GitHub'dan sıfırdan indirilen kod Tablo III–V'i birebir üretiyor.
 - Denetleyiciler 126/126 ve 120/120.
+
+## 28. tur (1 Aralık 2026): IEEE üyeliği (v32)
+
+Yazar satırı: "Ali~Çalhan,~\\IEEEmembership{Member,~IEEE}". Başka değişiklik yok; 10 sayfa, uyarı yok.

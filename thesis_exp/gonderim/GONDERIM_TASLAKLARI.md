@@ -1,6 +1,6 @@
 # Gönderim taslakları — IEEE Transactions on Wireless Communications
 
-*Taslak (v31'e göre güncellendi, 1 Aralık 2026). Göndermeden önce [köşeli parantez] içindekileri doldurun ve ortak
+*Taslak (v32'ye göre güncellendi, 1 Aralık 2026). Göndermeden önce [köşeli parantez] içindekileri doldurun ve ortak
 yazarlara onaylatın.*
 
 ---
@@ -105,11 +105,11 @@ bırakın.*
 | Makale türü | Regular paper |
 | Başlık | Latency-Aware Phase Optimization for Reconfigurable Intelligent Surfaces Serving Mobile Users |
 | Anahtar kelimeler | Reconfigurable intelligent surface; phase optimization; mobility; channel aging; computation latency (makaledeki Index Terms ile aynı) |
-| Yazarlar ve sıra | Seda Savaşçı Şen (sorumlu), Ali Çalhan, Murtaza Cicioğlu |
+| Yazarlar ve sıra | Seda Savaşçı Şen (sorumlu), Ali Çalhan (Member, IEEE), Murtaza Cicioğlu |
 | E-postalar | sedasavascisen@duzce.edu.tr; alicalhan@duzce.edu.tr; murtazacicioglu@uludag.edu.tr |
 | ORCID | Seda Savaşçı Şen: 0000-0001-8569-6454 · Ali Çalhan: 0000-0002-5798-3103 · Murtaza Cicioğlu: 0000-0002-5657-7402 |
 | Sayfa sayısı | 10 (çift sütun); ek belge 1 sayfa |
-| Dosyalar | Ana makale: `Latency-Aware_Phase_Optimization_v31.pdf`. Ek belge: `supplementary.pdf` ("Supplementary Material" olarak). LaTeX kaynağı (`LaTeX_kaynak_v29.zip`) kabulden sonra istenir. IEEE PDF eXpress ilk gönderimde gerekmez. |
+| Dosyalar | Ana makale: `Latency-Aware_Phase_Optimization_v32.pdf`. Ek belge: `supplementary.pdf` ("Supplementary Material" olarak). LaTeX kaynağı (`LaTeX_kaynak_v29.zip`) kabulden sonra istenir. IEEE PDF eXpress ilk gönderimde gerekmez. |
 | Kod/veri | https://github.com/sedasavascisen/ris-latency-mobility |
 | Fon | Yok |
 | Çıkar çatışması | Yok |

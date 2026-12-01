@@ -18,4 +18,4 @@ Görüşlerinizi bekliyorum.
 Saygılarımla,
 Seda
 
-Ekler: Latency-Aware_Phase_Optimization_v31.pdf, supplementary.pdf
+Ekler: Latency-Aware_Phase_Optimization_v32.pdf, supplementary.pdf
