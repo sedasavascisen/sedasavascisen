@@ -1,13 +1,13 @@
 # Gönderim taslakları — IEEE Transactions on Wireless Communications
 
-*Taslak (v29'a göre güncellendi, 30 Kasım 2026). Göndermeden önce [köşeli parantez] içindekileri doldurun ve ortak
+*Taslak (v30'a göre güncellendi, 1 Aralık 2026). Göndermeden önce [köşeli parantez] içindekileri doldurun ve ortak
 yazarlara onaylatın.*
 
 ---
 
 ## 1. Kapak mektubu (İngilizce; IEEE Author Portal'a yapıştırılacak: https://ieee.atyponrex.com/journal/twc)
 
-[Gönderim tarihi], 2026
+December 1, 2026
 
 Dear Editor,
 
@@ -57,12 +57,14 @@ budget.
 
 A one-page supplementary material file lists timing details and the sources of
 the additional checks. Every number in the manuscript is produced by a script
-from stored measurement files; the code and results are publicly available at
-https://github.com/sedasavascisen/ris-latency-mobility. The use of AI tools is
+from stored measurement files. The scripts behind every table and figure and
+the stored results are publicly available at
+https://github.com/sedasavascisen/ris-latency-mobility; the scripts of the
+additional checks are available on request. The use of AI tools is
 disclosed in the Acknowledgment, in accordance with IEEE policy.
 
-This manuscript is
-original, has not been published, and is not under consideration elsewhere.
+This manuscript is original, has not been published, and is not under
+consideration elsewhere.
 All authors have approved the submission.
 
 Thank you for your consideration.
@@ -104,10 +106,10 @@ bırakın.*
 | Başlık | Latency-Aware Phase Optimization for Reconfigurable Intelligent Surfaces Serving Mobile Users |
 | Anahtar kelimeler | Reconfigurable intelligent surface; phase optimization; mobility; channel aging; computation latency (makaledeki Index Terms ile aynı) |
 | Yazarlar ve sıra | Seda Savaşçı Şen (sorumlu), Ali Çalhan, Murtaza Cicioğlu |
-| E-postalar | sedasavascisen@duzce.edu.tr; alicalhan@gmail.com; murtazacicioglu@uludag.edu.tr |
+| E-postalar | sedasavascisen@duzce.edu.tr; alicalhan@duzce.edu.tr; murtazacicioglu@uludag.edu.tr |
 | ORCID | Seda Savaşçı Şen: 0000-0001-8569-6454 · Ali Çalhan: 0000-0002-5798-3103 · Murtaza Cicioğlu: 0000-0002-5657-7402 |
 | Sayfa sayısı | 10 (çift sütun); ek belge 1 sayfa |
-| Dosyalar | Ana makale: `Latency-Aware_Phase_Optimization_v29.pdf`. Ek belge: `supplementary.pdf` ("Supplementary Material" olarak). LaTeX kaynağı (`LaTeX_kaynak_v29.zip`) kabulden sonra istenir. IEEE PDF eXpress ilk gönderimde gerekmez. |
+| Dosyalar | Ana makale: `Latency-Aware_Phase_Optimization_v30.pdf`. Ek belge: `supplementary.pdf` ("Supplementary Material" olarak). LaTeX kaynağı (`LaTeX_kaynak_v29.zip`) kabulden sonra istenir. IEEE PDF eXpress ilk gönderimde gerekmez. |
 | Kod/veri | https://github.com/sedasavascisen/ris-latency-mobility |
 | Fon | Yok |
 | Çıkar çatışması | Yok |
