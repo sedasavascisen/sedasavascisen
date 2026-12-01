@@ -99,3 +99,31 @@ Durum değerleri: **uygun**, **uygun değil**, **kullanıcı yapacak**, **belirs
 | Sorumlu yazarın ORCID'i | **Tamam.** 0000-0001-8569-6454 |
 | AISY 2026 makalesini portalda ilgili yayın olarak bildirmek | **Kullanıcı yapacak.** |
 | GitHub bağlantısı | **Kullanıcı yapacak.** Depo açılmadan gönderilmemeli; makale bu adresi veriyor. |
+
+---
+
+## Son kontrol (1 Aralık 2026, v31)
+
+| # | Kural | Durum (v31) | Kanıt |
+| --- | --- | --- | --- |
+| 1 | Sayfa sınırı (13) | **uygun** | 10 sayfa, letter boyutu (`pdfinfo`) |
+| 2 | Şablon ve PDF | **uygun** | IEEEtran journal; 45 fontun hepsi gömülü; Type 3 font yok |
+| 3 | Şekil ve tabloların yeri | **uygun** | metin içinde |
+| 4 | Fazla sayfa ücreti | **uygun (şimdilik)** | 10 sayfa; biyografiler kabulden sonra eklenince aşılabilir |
+| 5 | Özet 75–200 kelime | **uygun** | 197 kelime ("Abstract—" dahil, `pdftotext`) |
+| 6 | Özette sembol ve kısaltma yok | **uygun** | matematik işareti yok; RIS özette açılıyor; yalnızca tire işaretleri |
+| 8 | 3–5 anahtar kelime | **uygun** | 5 terim |
+| 11 | Sonuç, özeti tekrar etmiyor | **uygun** | ortak sayılar yalnızca bağlam değerleri (1.5 m/s, 3–30 km/h, 48 adım) |
+| 12 | Yazar bilgisi | **uygun** | üç yazarın kurumu, ülkesi ve kurumsal e-postası; sorumlu yazar belirtilmiş |
+| 14 | YZ beyanı | **uygun** | Teşekkür bölümünde; sistem adı ve kullanım düzeyi var |
+| 15 | Kaynakça | **uygun** | 46 kaynak, hepsi atıflı ve PDF'ten kontrol edilmiş |
+| 18 | ORCID | **uygun** | üç yazarın ORCID'i hazırlık listesinde |
+| 19–21 | Portal alanları, sistem adı, kapak mektubu | **uygun** | başlık aynı; IEEE Author Portal; mektup 1 Aralık 2026 tarihli |
+| 25 | Veri ve kod | **uygun** | depo herkese açık; tablolar depodan birebir üretiliyor |
+| 27 | Gri tonlama | **uygun** | Şekil 2, 3 ve 5 gri tonlamada okunuyor (çizgi biçimi ve işaretçiler) |
+| 9 | IEEE Thesaurus terimleri | kullanıcı (isteğe bağlı) | |
+| 16 | Benzer çalışmanın bildirilmesi | **kullanıcı yapacak** | AISY 2026 makalesi portalda "related/similar paper" olarak yazılmalı; makalede zaten atıflı |
+| 17 | Yeni gönderim mi | **kullanıcı yapacak** | "new submission" |
+| 22 | Önerilen hakemler | **kullanıcı yapacak** | iki TWC editörü çıkarılmalı; diğerlerinin kurum ve e-postası teyit edilmeli |
+| 23 | Telif formu | **kullanıcı yapacak** | gönderim sonunda elektronik olarak imzalanır |
+| 24 | arXiv | **kullanıcı yapacak (isteğe bağlı)** | yüklenecekse IEEE notu eklenmeli |
