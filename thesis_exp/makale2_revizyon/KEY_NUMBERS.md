@@ -53,3 +53,5 @@ re-times the equal-millisecond comparison and records load and CPU model.
 | §VI-H, imperfect CSI | 6.08 → 3.54; ≤ 10 dB tied; 22.6 dB median | `thesis_exp/p4/kusurlu_csi/run.py`; `thesis_exp/denetim_log/scripts/u13_csi_rel_err.py` | `kusurlu_csi/raw/results.json`; `u13_csi_rel_err.out` |
 | §VI-H, CSI + pilots | 0.05–0.06 at 30 dB; tied at 20 dB; CD, long-run Adam behind | `thesis_exp/p4/onkodlayici_csi/run.py` | `raw/results.json` |
 | §VI-H, discrete phases | L* = 5/6/6; 9.5/14.1/14.9%; 16–501 ms; 1 bit: +0.25 (0.16–0.33), −0.04 (−0.11, 0.02) | `thesis_exp/p4/ayrik_faz/run.py` (timing), `run_exact.py`, `run_3bit.py` | `raw/results.json`, `raw/results_exact.json`, `raw/results_3bit.json` |
+
+| Adam step time 1.66 ms (13.3 ms for 8 steps; two threads, before the precoder fix) | budget-fraction timing run | `results/mumiso_budget_fraction.json` (2 threads, Adam-8 median 13.306 ms) |

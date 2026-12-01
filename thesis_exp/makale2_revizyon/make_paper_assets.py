@@ -98,7 +98,7 @@ lines = [r"\begin{tabular}{lrrrr}", r"\toprule",
          f"Random phase & {stats['rows']['random']['t0']:.3f} & -- & -- & -- \\\\"]
 for k in rows:
     e = eff[k]
-    lat = f"{e['latency_ms']:.2f}" if e["latency_ms"] < 1 else f"{e['latency_ms']:.1f}"
+    lat = f"{e['latency_ms']:.2f}" if e["latency_ms"] < 1 else str(__import__("decimal").Decimal(repr(round(e["latency_ms"], 6))).quantize(__import__("decimal").Decimal("0.1"), rounding="ROUND_HALF_UP"))  # half-up: 33.25 -> 33.3, like 19.95 -> 20.0
     mark = ("" if e["trusted"] else r"$^\dagger$") + (r"$^\ast$" if e["beyond_grid"] else "")
     lines.append(f"{names[k]} & {e['t0']:.3f} & {lat} & {e['effective']:.3f}{mark} "
                  f"& {e['stale']:.3f} \\\\")

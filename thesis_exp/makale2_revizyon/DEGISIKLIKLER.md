@@ -368,3 +368,30 @@ Uygulanmayan küçük bulgular raporda duruyor: sembol çakışmaları (Δ, τ, 
 - v28'e göre eklenen ve kaybolan bütün sayılar tek tek açıklandı.
 
 PDF: `Latency-Aware_Phase_Optimization_v29.pdf`. GitHub paketi yeniden kuruldu (185 dosya) ve web yüklemesi için 3 parçaya bölündü (67 / 72 / 46 dosya). Üç parça birleştirilince Tablo III–V birebir üretiliyor.
+
+## 27. tur (1 Aralık 2026): gönderim öncesi son kontrol (v31)
+
+**Bağımsız sayısal denetim** (`gonderim/DENETIM_V30_SAYISAL.md`): yaklaşık 470 değer kaynaklarıyla karşılaştırıldı; kritik ve orta bulgu yok. Uygulanan küçük bulgular:
+
+| Bulgu | Düzeltme |
+| --- | --- |
+| K1: Tablo III, Adam L = 20 gecikmesi 33.25 ms "33.2" (aynı tabloda 19.95 → "20.0") | "33.3"; üreticide yarımlar yukarı yuvarlanıyor (`make_paper_assets.py`, GitHub paketi de) |
+| K2: "1–8 sweeps" (gerçekte 1, 2, 3, 4 ve 8 tarama ölçüldü, `results/mumiso_cd_budget.json`) | Tablo II, §VI-A ve ek belgede "1, 2, 3, 4 (or/and) 8 sweeps" |
+| K3: "3–20 steps are tied" yalnızca pilotlu durumda hesaplandı | "With pilots it uses 6–8 Adam steps; 3–20 steps are tied…" |
+| K4: CD'nin serbest tazelemedeki üstünlüğü W = 25 ms'de yok | "with free refresh at W ≥ 50 ms or with pilots at W = 100 ms" |
+| K5: %14.9 tam gecikmede hesaplandı | "and exact-latency evaluation" |
+| Belge eksiği: 1.66 ms'nin ham kaynağı | `KEY_NUMBERS.md`'ye `results/mumiso_budget_fraction.json` (2 iş parçacığı, Adam-8 medyanı 13.306 ms) eklendi |
+
+K6 (xL* ≤ 0.17, türetilmiş değer) değiştirilmedi: doğru ve Önerme 1'in geçerlilik aralığını anlatıyor.
+
+**Diğer düzeltmeler**
+- Ali Çalhan'ın e-postası `alicalhan@duzce.edu.tr` yapıldı (v30).
+- Hocaya giden e-postada "sonuçlar aynı kalıyor" ifadesi makaledeki kapsama indirildi.
+- GitHub deposundaki ek belge kaynağı ve tablo üretici eşitlendi.
+
+**Kontrol**
+- 10 sayfa; özet 197 kelime; uyarı yok.
+- v30'dan farkı yalnızca yukarıdaki beş değişiklik.
+- LaTeX arşivi v31'i ve ek belgeyi birebir üretiyor.
+- GitHub'dan sıfırdan indirilen kod Tablo III–V'i birebir üretiyor.
+- Denetleyiciler 126/126 ve 120/120.
