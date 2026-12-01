@@ -1,0 +1,38 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{mathptmx}
+\usepackage[a4paper,margin=2.5cm]{geometry}\usepackage{url}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.6em}\pagestyle{empty}
+\begin{document}
+December 1, 2026
+
+Dear Editor,
+
+We are pleased to submit our manuscript entitled ``Latency-Aware Phase Optimization for Reconfigurable Intelligent Surfaces Serving Mobile Users'' by Seda Savaşçı Şen, Ali Çalhan and Murtaza Cicioğlu for consideration as a regular paper in the IEEE Transactions on Wireless Communications.
+
+Phase optimizers for reconfigurable intelligent surfaces (RISs) are usually compared by the rate they achieve on the channel they are given, although a pedestrian user changes the channel within tens of milliseconds and an iterative solver may require seconds. We evaluate each method on the channel that exists when its computation ends, termed the effective rate, using latencies measured on a processor, in a narrowband multi-user downlink with the 3GPP TR 38.901 indoor-office channel model and walking users.
+
+The main findings are:
+
+\begin{enumerate}
+\item At the measured step costs and at deployment, solvers with high initial-channel rates (coordinate descent, long-run Adam) are outperformed by a single-user heuristic that requires milliseconds.
+\item The effective rate has an interior maximum in the number of iterations. The optimum is governed by the step time relative to the Doppler frequency; a small-delay model shows that it exists for every nonzero step time and, with fitted constants, explains its scaling. A rule calibrated at a single speed selects the step count within a median of 0.08\% of the best in a pre-registered test over 60 unseen conditions.
+\item A learned update rule that outperforms tuned Adam at equal iteration counts is dominated by faster Adam configurations at equal measured latency.
+\end{enumerate}
+
+The manuscript also reports robustness checks that a reader is likely to ask for: standardized user speeds, a second classical optimizer, a larger surface, a Clarke channel, an operation-count cost model, pilot overhead, imperfect channel knowledge and discrete phases. Limitations, including the dependence of the method ranking on the implementation's latency ratio, are stated explicitly.
+
+We believe the manuscript fits the scope of the Transactions because it addresses a practical question at the core of RIS-aided system design, namely which optimizer a base station should run and for how many iterations, with a general evaluation framework, an analytical model and a reproducible measurement study. It also gives a methodological recommendation for learning-based communications: learned and classical methods should be compared at equal measured latency, against classical baselines tuned at each budget.
+
+A one-page supplementary material file lists timing details and the sources of the additional checks. Every number in the manuscript is produced by a script from stored measurement files. The scripts behind every table and figure and the stored results are publicly available at \url{https://github.com/sedasavascisen/ris-latency-mobility}; the scripts of the additional checks are available on request. The use of AI tools is disclosed in the Acknowledgment, in accordance with IEEE policy.
+
+This manuscript is original, has not been published, and is not under consideration elsewhere. All authors have approved the submission.
+
+Thank you for your consideration.
+
+Sincerely,
+
+Seda Savaşçı Şen (corresponding author)\\
+Department of Electrical and Electronics Engineering, Düzce University,\\
+Düzce, Türkiye\\
+sedasavascisen@duzce.edu.tr
+\end{document}
