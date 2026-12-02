@@ -20,8 +20,8 @@ CPU'da 0.75 ms ölçüldü (toplu iş hacmi 0.21 ms/örnek).
 
 Ön kayıttaki karar kuralı sağlandı: buluşun RMSE'si, doğrulamada seçilen D3 ağından her x'te ve üç tohum
 eşleşmesinin üçünde de düşük (GA sıfırı dışlıyor). **Ancak D3 ağı bu veride hiç öğrenemedi**: 8 ayarın
-hepsinde test RMSE'si ~104°, yani rastgele faz düzeyi (tekdüze hatanın RMSE'si π/√3 = 103.9°). Fark, D3 ağının
-kötü bir taban çizgisi olmasından geliyor; bu, buluşun güçlü bir üstünlüğü olarak sunulmamalı (bkz. ek kontrol).
+hepsinde test RMSE'si ~104°, yani rastgele faz düzeyi (tekdüze hatanın RMSE'si π/√3 = 103.9°). Farkın büyük kısmı, D3 ağının bu
+reçeteyle öğrenememesinden geliyor; büyüklüğü buluşun üstünlüğü olarak sunulmamalı (bkz. ek kontrol).
 
 | x | Buluş RMSE (°), tohum 0/1/2 | D3 seçilen | D3 birebir | Kapalı form | Buluş güç (dB, etikete göre) | Kapalı form güç (dB) |
 |---|---|---|---|---|---|---|
@@ -54,11 +54,37 @@ Yük ortalaması önce 0.42, sonra 0.51.
 
 ## Ek kontrol (ön kayıt DIŞI): D3 ağı daha iyi eğitilebilir mi?
 
-BEKLENİYOR
+D3 ağının hiç öğrenmemesi zayıf taban çizgisi şüphesi doğurduğu için, ön kayıttan sonra ayrı bir kontrol yapıldı:
+1000 nöron × 2 katman, ağırlık sönümü 0, 200 epok, öğrenme oranı her 50 epokta yarıya (tohum 0; `run.py --wd 0
+--epochs 200 --lr_step 50 --suffix _expl_wd0_e200`; `raw/fcn_*_expl_wd0_e200.json`).
+
+| x | Girdi | Doğrulama RMSE (°) | Test RMSE (°) | 200. epokta |
+|---|---|---|---|---|
+| 0 | açı sin/cos (D3) | 57.11 | 57.22 | hâlâ iyileşiyor (epok 150: 66.73) |
+| 0 | Re/Im | 59.03 | 59.01 | hâlâ iyileşiyor (epok 150: 66.89) |
+| 0.2 | açı sin/cos (D3) | 82.43 | 82.61 | hâlâ iyileşiyor (epok 150: 87.50) |
+| 0.2 | Re/Im | 102.76 | 102.52 | neredeyse öğrenmiyor |
+
+Sonuç: D3 ağı ağırlık sönümü kaldırılıp uzun eğitilince öğrenmeye başlıyor ve 200 epokta da yakınsamamış.
+**Ulaşabileceği en iyi değer bu kontrolle belirlenemedi** (daha uzun eğitim, ≥30 dakikalık iş olduğu için onaysız
+başlatılmadı). Dolayısıyla "buluş D3 ağından ~100° daha doğru" gibi bir büyüklük iddia edilemez; söylenebilecek olan,
+**aynı eğitim bütçesi ve reçetesiyle** buluşun ağının öğrendiği, D3 ağının öğrenemediğidir. Bunun olası nedeni,
+etiketin her eleman için yalnızca o elemanın iki açısına bağlı olması (θ_n = −∠F_n − ∠G_n): eleman başına aynı
+ağırlıkları kullanan evrişimli yapı bu eşleşmeyi doğrudan görür, tam bağlantılı ağ ise 128 girdinin hangi ikisinin
+eşleştiğini kendisi bulmak zorundadır. Bu bir mimari yatkınlık farkıdır; aynı yapı, hiç öğrenmeden, kapalı formla tam olarak hesaplanabilir.
 
 ## Yorum (patent sorusu açısından)
 
-BEKLENİYOR
+1. **D3'ün sinir ağına göre:** Aynı veri, aynı kanal hatası ve aynı eğitim reçetesiyle buluş belirgin biçimde daha doğru
+   (ön kayıtlı kural sağlandı). Ancak D3 ağı daha uzun ve ağırlık sönümsüz eğitilince iyileşmeye devam ediyor; farkın
+   büyüklüğü eğitim reçetesine bağlı ve kesin değildir.
+2. **D3'te açıklanan kapalı forma (Denklem 10) göre:** Buluş her düzeyde biraz daha kötü ve yaklaşık 40 kat daha yavaş.
+   Vekilin "objektif teknik problem" tanımı (kusurlu kanal bilgisi altında doğruluk–gecikme ilişkisi) bakımından buluş,
+   D3'ün kendisinde açıklanan eğitimsiz yönteme göre bir iyileşme sağlamıyor.
+3. **0,08 ms:** Patent raporunda çıkarım süresi olarak geçen değer, aynı ağın CPU'da tek örnek gecikmesi (0.75 ms)
+   değil; GPU'da toplu iş hacmidir.
+4. Bu veriler, buluş basamağı itirazını desteklemek için kullanılırsa 2. madde de birlikte sunulmalıdır; yalnızca
+   1. maddeyi sunmak, D3'teki daha iyi yöntemi gizlemek olur.
 
 ## Sınırlar
 
