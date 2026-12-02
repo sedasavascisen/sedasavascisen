@@ -1,0 +1,85 @@
+fcn_h200_l2_reim_x0.2_s0 ep  1 loss 0.50468 val 103.99 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep  2 loss 0.50104 val 104.11 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep  3 loss 0.50035 val 104.03 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep  4 loss 0.49987 val 104.05 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep  5 loss 0.49960 val 103.99 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep  6 loss 0.49941 val 103.99 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep  7 loss 0.49930 val 104.13 (0.7s)
+fcn_h200_l2_reim_x0.2_s0 ep  8 loss 0.49924 val 104.04 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep  9 loss 0.49924 val 104.08 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 10 loss 0.49925 val 103.94 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 11 loss 0.49922 val 103.95 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep 12 loss 0.49924 val 104.05 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 13 loss 0.49924 val 104.04 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 14 loss 0.49928 val 104.05 (0.4s)
+fcn_h200_l2_reim_x0.2_s0 ep 15 loss 0.49929 val 104.13 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 16 loss 0.49901 val 104.10 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep 17 loss 0.49896 val 104.09 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 18 loss 0.49895 val 104.08 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 19 loss 0.49895 val 104.03 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep 20 loss 0.49893 val 104.05 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 21 loss 0.49893 val 103.97 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 22 loss 0.49895 val 103.96 (0.4s)
+fcn_h200_l2_reim_x0.2_s0 ep 23 loss 0.49897 val 103.93 (0.4s)
+fcn_h200_l2_reim_x0.2_s0 ep 24 loss 0.49898 val 103.96 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 25 loss 0.49898 val 104.05 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 26 loss 0.49898 val 104.01 (0.7s)
+fcn_h200_l2_reim_x0.2_s0 ep 27 loss 0.49895 val 103.97 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep 28 loss 0.49899 val 104.00 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 29 loss 0.49898 val 104.00 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep 30 loss 0.49898 val 103.97 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 31 loss 0.49873 val 104.04 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 32 loss 0.49872 val 104.04 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 33 loss 0.49869 val 104.03 (0.4s)
+fcn_h200_l2_reim_x0.2_s0 ep 34 loss 0.49868 val 104.07 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 35 loss 0.49866 val 104.10 (0.4s)
+fcn_h200_l2_reim_x0.2_s0 ep 36 loss 0.49867 val 104.06 (0.4s)
+fcn_h200_l2_reim_x0.2_s0 ep 37 loss 0.49866 val 104.06 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 38 loss 0.49865 val 104.00 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep 39 loss 0.49867 val 104.02 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep 40 loss 0.49863 val 103.96 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 41 loss 0.49867 val 104.06 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 42 loss 0.49865 val 104.09 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep 43 loss 0.49864 val 104.09 (0.7s)
+fcn_h200_l2_reim_x0.2_s0 ep 44 loss 0.49863 val 104.11 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep 45 loss 0.49863 val 104.09 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 46 loss 0.49848 val 104.07 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 47 loss 0.49846 val 104.10 (0.5s)
+fcn_h200_l2_reim_x0.2_s0 ep 48 loss 0.49843 val 104.11 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep 49 loss 0.49844 val 104.09 (0.6s)
+fcn_h200_l2_reim_x0.2_s0 ep 50 loss 0.49842 val 104.10 (0.5s)
+{
+ "tag": "fcn_h200_l2_reim_x0.2_s0",
+ "config": {
+  "arm": "fcn",
+  "x": 0.2,
+  "seed": 0,
+  "hidden": 200,
+  "layers": 2,
+  "inp": "reim",
+  "epochs": 50,
+  "threads": 1,
+  "n": 40000
+ },
+ "params": 78864,
+ "commit": "242fea85ced97d03b05d8bb244a6e56792ac0979",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42; eval CEE draw seed 2026",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "val_rmse_deg": 104.1011995210021,
+ "test_rmse_deg": 103.98313373958325,
+ "sr5": 0.02802083333333333,
+ "p95_deg": 171.15279551214994,
+ "power_vs_label_db": {
+  "mean": -9.970569838658136,
+  "median": -9.760707817075367
+ },
+ "closed_form_same_csi": {
+  "test_rmse_deg": 27.611400724101504,
+  "power_vs_label_db_mean": -0.8822288911751386
+ },
+ "train_minutes": 0.4465019424756368
+}

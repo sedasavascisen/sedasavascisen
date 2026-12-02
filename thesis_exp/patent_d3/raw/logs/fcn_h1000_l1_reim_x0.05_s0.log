@@ -1,0 +1,85 @@
+fcn_h1000_l1_reim_x0.05_s0 ep  1 loss 0.51655 val 104.04 (0.9s)
+fcn_h1000_l1_reim_x0.05_s0 ep  2 loss 0.50931 val 103.87 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep  3 loss 0.50707 val 104.01 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep  4 loss 0.50555 val 103.80 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep  5 loss 0.50464 val 104.09 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep  6 loss 0.50400 val 103.90 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep  7 loss 0.50339 val 103.96 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep  8 loss 0.50306 val 104.00 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep  9 loss 0.50261 val 104.06 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 10 loss 0.50218 val 103.90 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 11 loss 0.50169 val 104.04 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep 12 loss 0.50110 val 104.08 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep 13 loss 0.50061 val 104.06 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep 14 loss 0.50023 val 104.12 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 15 loss 0.49992 val 104.13 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep 16 loss 0.49898 val 104.09 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 17 loss 0.49888 val 104.11 (0.6s)
+fcn_h1000_l1_reim_x0.05_s0 ep 18 loss 0.49889 val 104.10 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 19 loss 0.49890 val 104.06 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep 20 loss 0.49893 val 104.12 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 21 loss 0.49891 val 104.03 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 22 loss 0.49893 val 103.99 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 23 loss 0.49893 val 104.01 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 24 loss 0.49894 val 103.98 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 25 loss 0.49894 val 104.12 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 26 loss 0.49893 val 104.09 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 27 loss 0.49891 val 104.04 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep 28 loss 0.49893 val 104.05 (0.9s)
+fcn_h1000_l1_reim_x0.05_s0 ep 29 loss 0.49892 val 104.03 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep 30 loss 0.49889 val 104.12 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 31 loss 0.49834 val 104.07 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 32 loss 0.49832 val 104.07 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep 33 loss 0.49831 val 104.09 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 34 loss 0.49828 val 104.08 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep 35 loss 0.49827 val 104.08 (0.6s)
+fcn_h1000_l1_reim_x0.05_s0 ep 36 loss 0.49827 val 104.09 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep 37 loss 0.49826 val 104.11 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep 38 loss 0.49822 val 104.09 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 39 loss 0.49823 val 104.09 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 40 loss 0.49824 val 104.02 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 41 loss 0.49820 val 104.06 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 42 loss 0.49819 val 104.06 (0.6s)
+fcn_h1000_l1_reim_x0.05_s0 ep 43 loss 0.49819 val 104.06 (0.6s)
+fcn_h1000_l1_reim_x0.05_s0 ep 44 loss 0.49815 val 104.04 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep 45 loss 0.49815 val 104.05 (0.6s)
+fcn_h1000_l1_reim_x0.05_s0 ep 46 loss 0.49783 val 104.07 (0.6s)
+fcn_h1000_l1_reim_x0.05_s0 ep 47 loss 0.49783 val 104.05 (0.6s)
+fcn_h1000_l1_reim_x0.05_s0 ep 48 loss 0.49782 val 104.06 (0.7s)
+fcn_h1000_l1_reim_x0.05_s0 ep 49 loss 0.49781 val 104.08 (0.8s)
+fcn_h1000_l1_reim_x0.05_s0 ep 50 loss 0.49781 val 104.05 (0.7s)
+{
+ "tag": "fcn_h1000_l1_reim_x0.05_s0",
+ "config": {
+  "arm": "fcn",
+  "x": 0.05,
+  "seed": 0,
+  "hidden": 1000,
+  "layers": 1,
+  "inp": "reim",
+  "epochs": 50,
+  "threads": 1,
+  "n": 40000
+ },
+ "params": 193064,
+ "commit": "242fea85ced97d03b05d8bb244a6e56792ac0979",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42; eval CEE draw seed 2026",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "val_rmse_deg": 104.05232088010547,
+ "test_rmse_deg": 103.95361371250785,
+ "sr5": 0.02805208333333333,
+ "p95_deg": 171.10995812830146,
+ "power_vs_label_db": {
+  "mean": -9.913453567054681,
+  "median": -9.713346531109519
+ },
+ "closed_form_same_csi": {
+  "test_rmse_deg": 13.004931489011817,
+  "power_vs_label_db_mean": -0.19768740627337528
+ },
+ "train_minutes": 0.6058802405993143
+}

@@ -1,0 +1,234 @@
+{
+ "0.0": {
+  "selected": {
+   "hidden": 200,
+   "layers": 1,
+   "inp": "angle",
+   "val_rmse_deg": 103.86573924524095
+  },
+  "all": [
+   {
+    "val_rmse_deg": 103.86573924524095,
+    "hidden": 200,
+    "layers": 1,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 103.87731595995525,
+    "hidden": 1000,
+    "layers": 1,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 103.90194352832683,
+    "hidden": 200,
+    "layers": 2,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 103.97028178367285,
+    "hidden": 200,
+    "layers": 1,
+    "inp": "reim"
+   },
+   {
+    "val_rmse_deg": 104.03620839469029,
+    "hidden": 1000,
+    "layers": 1,
+    "inp": "reim"
+   },
+   {
+    "val_rmse_deg": 104.06318339725759,
+    "hidden": 1000,
+    "layers": 2,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 104.08502313689871,
+    "hidden": 1000,
+    "layers": 2,
+    "inp": "reim"
+   },
+   {
+    "val_rmse_deg": 104.11077064826341,
+    "hidden": 200,
+    "layers": 2,
+    "inp": "reim"
+   }
+  ]
+ },
+ "0.05": {
+  "selected": {
+   "hidden": 200,
+   "layers": 1,
+   "inp": "angle",
+   "val_rmse_deg": 103.91699475935603
+  },
+  "all": [
+   {
+    "val_rmse_deg": 103.91699475935603,
+    "hidden": 200,
+    "layers": 1,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 103.91744273616163,
+    "hidden": 1000,
+    "layers": 1,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 103.96425811113677,
+    "hidden": 200,
+    "layers": 2,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 104.03681494449594,
+    "hidden": 1000,
+    "layers": 2,
+    "inp": "reim"
+   },
+   {
+    "val_rmse_deg": 104.05232088010547,
+    "hidden": 1000,
+    "layers": 1,
+    "inp": "reim"
+   },
+   {
+    "val_rmse_deg": 104.0540607407828,
+    "hidden": 200,
+    "layers": 1,
+    "inp": "reim"
+   },
+   {
+    "val_rmse_deg": 104.06720403317766,
+    "hidden": 1000,
+    "layers": 2,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 104.11637952624112,
+    "hidden": 200,
+    "layers": 2,
+    "inp": "reim"
+   }
+  ]
+ },
+ "0.2": {
+  "selected": {
+   "hidden": 200,
+   "layers": 1,
+   "inp": "angle",
+   "val_rmse_deg": 103.85533256192844
+  },
+  "all": [
+   {
+    "val_rmse_deg": 103.85533256192844,
+    "hidden": 200,
+    "layers": 1,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 103.86974149220343,
+    "hidden": 1000,
+    "layers": 1,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 103.91315730661844,
+    "hidden": 1000,
+    "layers": 2,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 103.96771694364692,
+    "hidden": 200,
+    "layers": 2,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 104.0240864852296,
+    "hidden": 200,
+    "layers": 1,
+    "inp": "reim"
+   },
+   {
+    "val_rmse_deg": 104.02689075469317,
+    "hidden": 1000,
+    "layers": 2,
+    "inp": "reim"
+   },
+   {
+    "val_rmse_deg": 104.03866585930875,
+    "hidden": 1000,
+    "layers": 1,
+    "inp": "reim"
+   },
+   {
+    "val_rmse_deg": 104.1011995210021,
+    "hidden": 200,
+    "layers": 2,
+    "inp": "reim"
+   }
+  ]
+ },
+ "0.5": {
+  "selected": {
+   "hidden": 1000,
+   "layers": 2,
+   "inp": "angle",
+   "val_rmse_deg": 103.91438379990859
+  },
+  "all": [
+   {
+    "val_rmse_deg": 103.91438379990859,
+    "hidden": 1000,
+    "layers": 2,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 103.91553054716722,
+    "hidden": 1000,
+    "layers": 2,
+    "inp": "reim"
+   },
+   {
+    "val_rmse_deg": 103.95438904687775,
+    "hidden": 1000,
+    "layers": 1,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 103.95468981009562,
+    "hidden": 1000,
+    "layers": 1,
+    "inp": "reim"
+   },
+   {
+    "val_rmse_deg": 103.95610870850895,
+    "hidden": 200,
+    "layers": 1,
+    "inp": "angle"
+   },
+   {
+    "val_rmse_deg": 103.9732024043932,
+    "hidden": 200,
+    "layers": 2,
+    "inp": "reim"
+   },
+   {
+    "val_rmse_deg": 103.9770843135653,
+    "hidden": 200,
+    "layers": 1,
+    "inp": "reim"
+   },
+   {
+    "val_rmse_deg": 104.0102940626354,
+    "hidden": 200,
+    "layers": 2,
+    "inp": "angle"
+   }
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+cnnlstm_x0.5_s1 ep  1 loss 0.39258 val 58.01 (14.7s)
+cnnlstm_x0.5_s1 ep  2 loss 0.29119 val 54.40 (13.9s)
+cnnlstm_x0.5_s1 ep  3 loss 0.27490 val 52.04 (13.1s)
+cnnlstm_x0.5_s1 ep  4 loss 0.26603 val 51.11 (12.7s)
+cnnlstm_x0.5_s1 ep  5 loss 0.26173 val 50.43 (13.8s)
+cnnlstm_x0.5_s1 ep  6 loss 0.25894 val 50.07 (13.8s)
+cnnlstm_x0.5_s1 ep  7 loss 0.25811 val 49.92 (14.1s)
+cnnlstm_x0.5_s1 ep  8 loss 0.25712 val 49.73 (13.9s)
+cnnlstm_x0.5_s1 ep  9 loss 0.25568 val 49.98 (14.5s)
+cnnlstm_x0.5_s1 ep 10 loss 0.25579 val 49.53 (14.2s)
+cnnlstm_x0.5_s1 ep 11 loss 0.25455 val 49.46 (12.6s)
+cnnlstm_x0.5_s1 ep 12 loss 0.25477 val 49.38 (13.8s)
+cnnlstm_x0.5_s1 ep 13 loss 0.25438 val 49.69 (13.0s)
+cnnlstm_x0.5_s1 ep 14 loss 0.25426 val 49.78 (13.3s)
+cnnlstm_x0.5_s1 ep 15 loss 0.25340 val 49.49 (14.2s)
+cnnlstm_x0.5_s1 ep 16 loss 0.25277 val 49.22 (13.1s)
+cnnlstm_x0.5_s1 ep 17 loss 0.25197 val 49.13 (13.9s)
+cnnlstm_x0.5_s1 ep 18 loss 0.25224 val 49.33 (12.9s)
+cnnlstm_x0.5_s1 ep 19 loss 0.25209 val 49.11 (14.3s)
+cnnlstm_x0.5_s1 ep 20 loss 0.25238 val 49.15 (14.5s)
+cnnlstm_x0.5_s1 ep 21 loss 0.25213 val 49.05 (14.5s)
+cnnlstm_x0.5_s1 ep 22 loss 0.25202 val 49.00 (16.3s)
+cnnlstm_x0.5_s1 ep 23 loss 0.25211 val 49.03 (15.7s)
+cnnlstm_x0.5_s1 ep 24 loss 0.25172 val 49.09 (14.6s)
+cnnlstm_x0.5_s1 ep 25 loss 0.25188 val 49.13 (15.3s)
+cnnlstm_x0.5_s1 ep 26 loss 0.25226 val 49.04 (14.8s)
+cnnlstm_x0.5_s1 ep 27 loss 0.25216 val 49.06 (15.1s)
+cnnlstm_x0.5_s1 ep 28 loss 0.25142 val 49.03 (14.9s)
+cnnlstm_x0.5_s1 ep 29 loss 0.25171 val 49.11 (14.3s)
+cnnlstm_x0.5_s1 ep 30 loss 0.25162 val 49.17 (14.0s)
+cnnlstm_x0.5_s1 ep 31 loss 0.25132 val 48.96 (13.3s)
+cnnlstm_x0.5_s1 ep 32 loss 0.25146 val 49.14 (13.9s)
+cnnlstm_x0.5_s1 ep 33 loss 0.25135 val 48.96 (13.5s)
+cnnlstm_x0.5_s1 ep 34 loss 0.25147 val 48.96 (13.7s)
+cnnlstm_x0.5_s1 ep 35 loss 0.25066 val 48.96 (14.1s)
+cnnlstm_x0.5_s1 ep 36 loss 0.25107 val 48.94 (12.9s)
+cnnlstm_x0.5_s1 ep 37 loss 0.25071 val 48.94 (13.9s)
+cnnlstm_x0.5_s1 ep 38 loss 0.25138 val 49.07 (13.4s)
+cnnlstm_x0.5_s1 ep 39 loss 0.25119 val 49.02 (14.0s)
+cnnlstm_x0.5_s1 ep 40 loss 0.25103 val 48.93 (15.3s)
+cnnlstm_x0.5_s1 ep 41 loss 0.25091 val 48.98 (14.7s)
+cnnlstm_x0.5_s1 ep 42 loss 0.25103 val 49.06 (13.7s)
+cnnlstm_x0.5_s1 ep 43 loss 0.25087 val 48.93 (13.9s)
+cnnlstm_x0.5_s1 ep 44 loss 0.25123 val 48.94 (14.4s)
+cnnlstm_x0.5_s1 ep 45 loss 0.25131 val 48.93 (13.2s)
+cnnlstm_x0.5_s1 ep 46 loss 0.25085 val 48.90 (13.6s)
+cnnlstm_x0.5_s1 ep 47 loss 0.25087 val 48.95 (13.3s)
+cnnlstm_x0.5_s1 ep 48 loss 0.25086 val 48.89 (13.8s)
+cnnlstm_x0.5_s1 ep 49 loss 0.25053 val 48.90 (13.1s)
+cnnlstm_x0.5_s1 ep 50 loss 0.25035 val 48.89 (13.3s)
+{
+ "tag": "cnnlstm_x0.5_s1",
+ "config": {
+  "arm": "cnnlstm",
+  "x": 0.5,
+  "seed": 1,
+  "hidden": 200,
+  "layers": 1,
+  "inp": "angle",
+  "epochs": 50,
+  "threads": 2,
+  "n": 40000
+ },
+ "params": 162562,
+ "commit": "242fea85ced97d03b05d8bb244a6e56792ac0979",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42; eval CEE draw seed 2026",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "val_rmse_deg": 48.88980356921243,
+ "test_rmse_deg": 48.9151459789779,
+ "sr5": 0.09155729166666667,
+ "p95_deg": 99.8245047382626,
+ "power_vs_label_db": {
+  "mean": -2.5964471358767187,
+  "median": -2.404290554328065
+ },
+ "closed_form_same_csi": {
+  "test_rmse_deg": 48.70396611679461,
+  "power_vs_label_db_mean": -2.5826578081444267
+ },
+ "train_minutes": 11.660039019584655
+}

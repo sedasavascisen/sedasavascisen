@@ -1,0 +1,85 @@
+fcn_h200_l1_angle_x0.05_s2 ep  1 loss 0.50983 val 103.81 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep  2 loss 0.50164 val 103.95 (0.4s)
+fcn_h200_l1_angle_x0.05_s2 ep  3 loss 0.50116 val 103.90 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep  4 loss 0.50084 val 103.76 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep  5 loss 0.50057 val 103.86 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep  6 loss 0.50035 val 103.81 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep  7 loss 0.50018 val 104.05 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep  8 loss 0.50002 val 103.88 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep  9 loss 0.49983 val 103.94 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 10 loss 0.49972 val 103.87 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 11 loss 0.49959 val 103.91 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 12 loss 0.49943 val 103.86 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 13 loss 0.49935 val 103.93 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 14 loss 0.49925 val 103.97 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 15 loss 0.49920 val 103.89 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 16 loss 0.49857 val 103.91 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 17 loss 0.49852 val 103.89 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 18 loss 0.49853 val 103.92 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 19 loss 0.49856 val 103.90 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 20 loss 0.49855 val 103.96 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 21 loss 0.49855 val 103.93 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 22 loss 0.49856 val 103.91 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 23 loss 0.49857 val 103.94 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 24 loss 0.49857 val 103.95 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 25 loss 0.49859 val 103.94 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 26 loss 0.49859 val 103.96 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 27 loss 0.49860 val 103.92 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 28 loss 0.49861 val 103.92 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 29 loss 0.49860 val 103.92 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 30 loss 0.49862 val 103.96 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 31 loss 0.49825 val 103.91 (0.4s)
+fcn_h200_l1_angle_x0.05_s2 ep 32 loss 0.49825 val 103.91 (0.4s)
+fcn_h200_l1_angle_x0.05_s2 ep 33 loss 0.49824 val 103.91 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 34 loss 0.49826 val 103.88 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 35 loss 0.49825 val 103.89 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 36 loss 0.49826 val 103.92 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 37 loss 0.49825 val 103.91 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 38 loss 0.49824 val 103.90 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 39 loss 0.49826 val 103.91 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 40 loss 0.49827 val 103.92 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 41 loss 0.49825 val 103.91 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 42 loss 0.49825 val 103.90 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 43 loss 0.49827 val 103.90 (0.5s)
+fcn_h200_l1_angle_x0.05_s2 ep 44 loss 0.49826 val 103.89 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 45 loss 0.49826 val 103.90 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 46 loss 0.49803 val 103.91 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 47 loss 0.49805 val 103.91 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 48 loss 0.49804 val 103.90 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 49 loss 0.49804 val 103.92 (0.6s)
+fcn_h200_l1_angle_x0.05_s2 ep 50 loss 0.49804 val 103.91 (0.5s)
+{
+ "tag": "fcn_h200_l1_angle_x0.05_s2",
+ "config": {
+  "arm": "fcn",
+  "x": 0.05,
+  "seed": 2,
+  "hidden": 200,
+  "layers": 1,
+  "inp": "angle",
+  "epochs": 50,
+  "threads": 1,
+  "n": 40000
+ },
+ "params": 38664,
+ "commit": "242fea85ced97d03b05d8bb244a6e56792ac0979",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42; eval CEE draw seed 2026",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "val_rmse_deg": 103.9083635368596,
+ "test_rmse_deg": 103.97233696598546,
+ "sr5": 0.027432291666666667,
+ "p95_deg": 171.07250998869782,
+ "power_vs_label_db": {
+  "mean": -9.856036730028665,
+  "median": -9.800510927856351
+ },
+ "closed_form_same_csi": {
+  "test_rmse_deg": 13.004931489011817,
+  "power_vs_label_db_mean": -0.19768740627337528
+ },
+ "train_minutes": 0.4495375434557597
+}

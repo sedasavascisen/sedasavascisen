@@ -26,10 +26,14 @@ ap.add_argument("--inp", default="angle", choices=["angle", "reim"])
 ap.add_argument("--epochs", type=int, default=50)
 ap.add_argument("--threads", type=int, default=2)
 ap.add_argument("--n", type=int, default=40000)
+# exploratory (NOT pre-registered; defaults = the pre-registered recipe): FCN training-recipe robustness
+ap.add_argument("--wd", type=float, default=1e-4)
+ap.add_argument("--lr_step", type=int, default=15)
+ap.add_argument("--suffix", default="")
 a = ap.parse_args()
 OUT = pathlib.Path(__file__).resolve().parent / "raw"; OUT.mkdir(exist_ok=True)
 tag = (f"cnnlstm_x{a.x}_s{a.seed}" if a.arm == "cnnlstm"
-       else f"fcn_h{a.hidden}_l{a.layers}_{a.inp}_x{a.x}_s{a.seed}")
+       else f"fcn_h{a.hidden}_l{a.layers}_{a.inp}_x{a.x}_s{a.seed}") + a.suffix
 torch.manual_seed(a.seed); torch.set_num_threads(a.threads)
 
 cache = ROOT / "audit" / "raw" / "data" / f"m1_N32_n{a.n}_seed42.npz"
@@ -100,8 +104,8 @@ class FCN(nn.Module):                                             # D3: fully co
 model = CNNLSTM() if a.arm == "cnnlstm" else FCN()
 nparam = sum(p.numel() for p in model.parameters())
 loss_fn = lambda o, t: 0.5 * ((o - t) ** 2).sum(-1).mean()
-opt = torch.optim.Adam(model.parameters(), lr=1e-3, weight_decay=1e-4)
-sched = torch.optim.lr_scheduler.StepLR(opt, step_size=15, gamma=0.5)
+opt = torch.optim.Adam(model.parameters(), lr=1e-3, weight_decay=a.wd)
+sched = torch.optim.lr_scheduler.StepLR(opt, step_size=a.lr_step, gamma=0.5)
 wrap = lambda d: np.angle(np.exp(1j * d))
 
 

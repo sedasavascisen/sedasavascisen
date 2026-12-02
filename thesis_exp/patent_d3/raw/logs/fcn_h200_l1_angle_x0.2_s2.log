@@ -1,0 +1,85 @@
+fcn_h200_l1_angle_x0.2_s2 ep  1 loss 0.50982 val 103.85 (0.7s)
+fcn_h200_l1_angle_x0.2_s2 ep  2 loss 0.50176 val 104.02 (0.6s)
+fcn_h200_l1_angle_x0.2_s2 ep  3 loss 0.50129 val 103.96 (0.4s)
+fcn_h200_l1_angle_x0.2_s2 ep  4 loss 0.50100 val 103.81 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep  5 loss 0.50070 val 103.89 (0.6s)
+fcn_h200_l1_angle_x0.2_s2 ep  6 loss 0.50049 val 103.91 (0.6s)
+fcn_h200_l1_angle_x0.2_s2 ep  7 loss 0.50033 val 103.97 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep  8 loss 0.50013 val 103.91 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep  9 loss 0.49993 val 103.99 (0.6s)
+fcn_h200_l1_angle_x0.2_s2 ep 10 loss 0.49984 val 103.87 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 11 loss 0.49971 val 103.93 (0.4s)
+fcn_h200_l1_angle_x0.2_s2 ep 12 loss 0.49953 val 103.99 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 13 loss 0.49943 val 103.85 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 14 loss 0.49936 val 103.96 (0.6s)
+fcn_h200_l1_angle_x0.2_s2 ep 15 loss 0.49932 val 103.92 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 16 loss 0.49871 val 103.93 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 17 loss 0.49867 val 103.93 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 18 loss 0.49868 val 103.90 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 19 loss 0.49871 val 103.89 (0.4s)
+fcn_h200_l1_angle_x0.2_s2 ep 20 loss 0.49868 val 103.93 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 21 loss 0.49868 val 103.94 (0.4s)
+fcn_h200_l1_angle_x0.2_s2 ep 22 loss 0.49871 val 103.85 (0.4s)
+fcn_h200_l1_angle_x0.2_s2 ep 23 loss 0.49871 val 103.92 (0.4s)
+fcn_h200_l1_angle_x0.2_s2 ep 24 loss 0.49872 val 103.93 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 25 loss 0.49873 val 103.90 (0.6s)
+fcn_h200_l1_angle_x0.2_s2 ep 26 loss 0.49873 val 103.87 (0.6s)
+fcn_h200_l1_angle_x0.2_s2 ep 27 loss 0.49875 val 103.90 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 28 loss 0.49875 val 103.86 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 29 loss 0.49874 val 103.90 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 30 loss 0.49873 val 103.96 (0.6s)
+fcn_h200_l1_angle_x0.2_s2 ep 31 loss 0.49843 val 103.90 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 32 loss 0.49840 val 103.95 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 33 loss 0.49841 val 103.93 (0.4s)
+fcn_h200_l1_angle_x0.2_s2 ep 34 loss 0.49840 val 103.93 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 35 loss 0.49841 val 103.92 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 36 loss 0.49843 val 103.94 (0.6s)
+fcn_h200_l1_angle_x0.2_s2 ep 37 loss 0.49843 val 103.95 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 38 loss 0.49842 val 103.96 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 39 loss 0.49841 val 103.93 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 40 loss 0.49842 val 103.91 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 41 loss 0.49844 val 103.94 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 42 loss 0.49842 val 103.97 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 43 loss 0.49843 val 103.94 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 44 loss 0.49843 val 103.93 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 45 loss 0.49842 val 103.92 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 46 loss 0.49825 val 103.91 (0.6s)
+fcn_h200_l1_angle_x0.2_s2 ep 47 loss 0.49825 val 103.90 (0.4s)
+fcn_h200_l1_angle_x0.2_s2 ep 48 loss 0.49821 val 103.92 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 49 loss 0.49821 val 103.94 (0.5s)
+fcn_h200_l1_angle_x0.2_s2 ep 50 loss 0.49818 val 103.93 (0.5s)
+{
+ "tag": "fcn_h200_l1_angle_x0.2_s2",
+ "config": {
+  "arm": "fcn",
+  "x": 0.2,
+  "seed": 2,
+  "hidden": 200,
+  "layers": 1,
+  "inp": "angle",
+  "epochs": 50,
+  "threads": 1,
+  "n": 40000
+ },
+ "params": 38664,
+ "commit": "242fea85ced97d03b05d8bb244a6e56792ac0979",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42; eval CEE draw seed 2026",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "val_rmse_deg": 103.9282069049377,
+ "test_rmse_deg": 104.03587237614416,
+ "sr5": 0.028203125,
+ "p95_deg": 171.05225604382858,
+ "power_vs_label_db": {
+  "mean": -9.906676645914903,
+  "median": -9.830109050366815
+ },
+ "closed_form_same_csi": {
+  "test_rmse_deg": 27.611400724101504,
+  "power_vs_label_db_mean": -0.8822288911751386
+ },
+ "train_minutes": 0.42946292956670123
+}
