@@ -1,0 +1,49 @@
+{
+ "tag": "fcn_h200_l1_angle_x0.2_s0",
+ "config": {
+  "arm": "fcn",
+  "x": 0.2,
+  "seed": 0,
+  "hidden": 200,
+  "layers": 1,
+  "inp": "angle",
+  "epochs": 2,
+  "threads": 1,
+  "n": 40000
+ },
+ "params": 38664,
+ "commit": "1b035eeb6c2c61489fe776be3ec9920c6052e9e5",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42; eval CEE draw seed 2026",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "val_rmse_deg": 103.96949794985592,
+ "test_rmse_deg": 104.02836989559067,
+ "sr5": 0.027713541666666668,
+ "p95_deg": 170.99398124827783,
+ "power_vs_label_db": {
+  "mean": -9.911490098540147,
+  "median": -9.747858447131698
+ },
+ "closed_form_same_csi": {
+  "test_rmse_deg": 27.611400724101504,
+  "power_vs_label_db_mean": -0.8822288911751386
+ },
+ "train_minutes": 0.04817976554234823,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.5098819697243827,
+   "val_rmse_deg": 104.05019633329643,
+   "sec": 2.319232940673828
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.5017618733814785,
+   "val_rmse_deg": 103.96949794985592,
+   "sec": 0.4613614082336426
+  }
+ ]
+}

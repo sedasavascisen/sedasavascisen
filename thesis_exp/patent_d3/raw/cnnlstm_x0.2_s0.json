@@ -1,0 +1,43 @@
+{
+ "tag": "cnnlstm_x0.2_s0",
+ "config": {
+  "arm": "cnnlstm",
+  "x": 0.2,
+  "seed": 0,
+  "hidden": 200,
+  "layers": 1,
+  "inp": "angle",
+  "epochs": 1,
+  "threads": 2,
+  "n": 40000
+ },
+ "params": 162562,
+ "commit": "1b035eeb6c2c61489fe776be3ec9920c6052e9e5",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42; eval CEE draw seed 2026",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "val_rmse_deg": 41.81329404581566,
+ "test_rmse_deg": 41.81951263902956,
+ "sr5": 0.12019270833333333,
+ "p95_deg": 86.24835663482087,
+ "power_vs_label_db": {
+  "mean": -1.282123142314054,
+  "median": -1.1783600303860204
+ },
+ "closed_form_same_csi": {
+  "test_rmse_deg": 27.611400724101504,
+  "power_vs_label_db_mean": -0.8822288911751386
+ },
+ "train_minutes": 0.2564796765645345,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.3230594879729407,
+   "val_rmse_deg": 41.81329404581566,
+   "sec": 14.667827844619751
+  }
+ ]
+}
