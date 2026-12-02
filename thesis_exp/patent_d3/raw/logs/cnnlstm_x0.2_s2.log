@@ -1,0 +1,5 @@
+cnnlstm_x0.2_s2 ep  1 loss 0.32503 val 41.47 (13.7s)
+cnnlstm_x0.2_s2 ep  2 loss 0.16378 val 35.74 (13.5s)
+cnnlstm_x0.2_s2 ep  3 loss 0.14177 val 31.93 (13.3s)
+cnnlstm_x0.2_s2 ep  4 loss 0.13163 val 30.46 (13.8s)
+cnnlstm_x0.2_s2 ep  5 loss 0.12648 val 29.90 (12.8s)
