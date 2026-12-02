@@ -1,0 +1,2 @@
+cnnlstm_x0.05_s2 ep  1 loss 0.27491 val 30.14 (14.3s)
+cnnlstm_x0.05_s2 ep  2 loss 0.08615 val 23.80 (15.4s)
