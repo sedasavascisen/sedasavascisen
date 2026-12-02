@@ -60,7 +60,7 @@ CPU Intel Xeon 2.10 GHz, 1 iş parçacığı, PyTorch 2.15; kestirilen kanaldan 
 Tek örnek: 1000 çağrı × 5 tur, tur medyanlarının medyanı [en küçük, en büyük tur]. Toplu: 6000 örnek tek çağrı.
 Yük ortalaması (1/5/15 dk) önce 0.42/1.89/3.01, sonra 0.51/1.86/2.99: ilk değer kurala uyuyor, ama makine ölçümden
 hemen önce eğitimle meşguldü. D3 seçilen satırı: x = 0.5'te seçim, hepsi rastgele düzeyde olan ayarlar arasında
-0.05°'lik doğrulama farkıyla yapıldı; bu satır yalnızca daha büyük bir tam bağlantılı ağın süresini gösterir.
+doğrulamada birebir D3 ayarından 0.04°, ikinciden 0.001° farkla yapıldı; bu satır yalnızca daha büyük bir tam bağlantılı ağın süresini gösterir.
 
 | Yöntem | Parametre | Tek örnek (ms) | Toplu (µs/örnek) |
 |---|---|---|---|
@@ -101,9 +101,9 @@ eşleştiğini kendisi bulmak zorundadır. Bu bir mimari yatkınlık farkıdır;
    Vekilin "objektif teknik problem" tanımı (kusurlu kanal bilgisi altında doğruluk–gecikme ilişkisi) bakımından buluş,
    D3'ün kendisinde açıklanan eğitimsiz yönteme göre bir iyileşme sağlamıyor.
 3. **0,08 ms:** Patent raporunda çıkarım süresi olarak geçen değer, tüm test kümesinin toplu tahmin süresinin örnek
-   sayısına bölünmesiyle elde edilmiş (GPU yapılandırılmış; kayıtlı çıktısı yok). Aynı ağın CPU'da tek örnek gecikmesi 0.75 ms.
-4. Bu veriler, buluş basamağı itirazını desteklemek için kullanılırsa 2. madde de birlikte sunulmalıdır; yalnızca
-   1. maddeyi sunmak, D3'teki daha iyi yöntemi gizlemek olur.
+   sayısına bölünmesiyle elde edilmiş (eğitim GPU'da yapılandırılmış, tahminin hangi aygıtta yapıldığı betikte belirtilmemiş; kayıtlı çıktısı yok). Aynı ağın CPU'da tek örnek gecikmesi 0.75 ms.
+4. Bu veriler, buluş basamağı itirazını desteklemek için kullanılırsa 2. madde de birlikte sunulmalıdır; yalnızca birinci
+   maddeyi sunmak, D3'teki daha iyi yöntemi gizlemek olur.
 
 ## Sınırlar ve ön kayıttan sapmalar
 
