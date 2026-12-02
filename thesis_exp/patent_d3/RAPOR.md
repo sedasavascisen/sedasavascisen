@@ -13,8 +13,9 @@ Tek örnek gecikmesi: buluş 0.75 ms, kapalı form 0.019 ms (CPU, tek iş parça
 Bu nedenle "buluş, D3'te açıklanan yöntemlere göre beklenmedik bir teknik etki sağlar" iddiası bu verilerle
 **desteklenmez**: D3'te açıklanan en basit yöntem buluştan hem doğru hem hızlıdır.
 
-Ayrıca: patent raporundaki 0,08 ms çıkarım süresi GPU'da toplu iş hacmidir; burada aynı ağın tek örnek gecikmesi
-CPU'da 0.75 ms ölçüldü (toplu iş hacmi 0.21 ms/örnek).
+Ayrıca: patent raporundaki 0,08 ms'yi raporlayan betik (`aisy_paket/orijinal/theta_NN_multioutput.m`, satır 101–103), tüm
+test kümesinin tek seferde (toplu) tahmin süresini örnek sayısına bölüyor; eğitim GPU'da yapılandırılmış (satır 91).
+Bu koşunun kayıtlı çıktısı yok. Burada aynı ağın tek örnek gecikmesi CPU'da 0.75 ms ölçüldü (toplu iş hacmi 0.21 ms/örnek).
 
 ## Ön kayıtlı birincil sonuç (D3'ün sinir ağına karşı)
 
@@ -39,11 +40,27 @@ Buluş − D3 seçilen: −54.9 ile −101.2° arası, hepsi sıfırın altında
 Kontrol: x = 0'da buluşun üç tohumu (3.18 / 2.77 / 3.90°) daha önceki bağımsız denetimle (`audit/raw/train/cnnlstm_N32_s*.json`)
 birebir aynı; veri, bölme ve reçete doğru kuruldu. Tohum 1'in 2.77°'si makaledeki değerdir.
 
+## İkincil doğruluk ölçütleri (ön kayıtlı)
+
+SR@5: eleman başına |hata| < 5° oranı (`run.py`, `raw/*.json` → `sr5`); p95: eleman hatalarının 95. yüzdeliği.
+(`raw/analysis.json` içindeki `sr5` farklı tanımlıdır: senaryo başına RMS < 5°; raporda kullanılmadı.)
+
+| x | Buluş SR@5, tohum 0/1/2 | Buluş p95 (°) | D3 birebir SR@5 | D3 birebir p95 (°) | Kapalı form SR@5 | Kapalı form p95 (°) |
+|---|---|---|---|---|---|---|
+| 0 | 0.948 / 0.963 / 0.929 | 5.1 / 4.4 / 5.8 | 0.027–0.028 | 171.0–171.1 | 1.000 | 0.0 |
+| 0.05 | 0.296 / 0.297 / 0.294 | 26.2 / 26.1 / 26.4 | 0.027–0.028 | 171.1 | 0.301 | 25.6 |
+| 0.2 | 0.150 / 0.150 / 0.149 | 54.8 / 54.7 / 55.0 | 0.028 | 171.1 | 0.150 | 54.3 |
+| 0.5 | 0.091 / 0.092 / 0.093 | 99.9 / 99.8 / 99.9 | 0.028 | 171.0–171.1 | 0.092 | 99.3 |
+
+Alınan güçte de kapalı form x > 0'da her tohumda buluştan biraz iyi (buluş − kapalı form −0.0055 ile −0.0153 dB, GA'ların hepsi sıfırın altında).
+
 ## Hesaplama süresi (`raw/latency.json`)
 
 CPU Intel Xeon 2.10 GHz, 1 iş parçacığı, PyTorch 2.15; kestirilen kanaldan (karmaşık F̂, Ĝ) faz vektörüne uçtan uca.
 Tek örnek: 1000 çağrı × 5 tur, tur medyanlarının medyanı [en küçük, en büyük tur]. Toplu: 6000 örnek tek çağrı.
-Yük ortalaması önce 0.42, sonra 0.51.
+Yük ortalaması (1/5/15 dk) önce 0.42/1.89/3.01, sonra 0.51/1.86/2.99: ilk değer kurala uyuyor, ama makine ölçümden
+hemen önce eğitimle meşguldü. D3 seçilen satırı: x = 0.5'te seçim, hepsi rastgele düzeyde olan ayarlar arasında
+0.05°'lik doğrulama farkıyla yapıldı; bu satır yalnızca daha büyük bir tam bağlantılı ağın süresini gösterir.
 
 | Yöntem | Parametre | Tek örnek (ms) | Toplu (µs/örnek) |
 |---|---|---|---|
@@ -54,11 +71,12 @@ Yük ortalaması önce 0.42, sonra 0.51.
 
 ## Ek kontrol (ön kayıt DIŞI): D3 ağı daha iyi eğitilebilir mi?
 
-D3 ağının hiç öğrenmemesi zayıf taban çizgisi şüphesi doğurduğu için, ön kayıttan sonra ayrı bir kontrol yapıldı:
+D3 ağının hiç öğrenmemesi zayıf taban çizgisi şüphesi doğurduğu için, ön kayıttan sonra ayrı, tek tohumlu bir kontrol yapıldı.
+Bu kontrolde ağ daha büyük (1 194 064 parametre; 104°'lik birebir D3 ağı 38 664) ve reçete farklı:
 1000 nöron × 2 katman, ağırlık sönümü 0, 200 epok, öğrenme oranı her 50 epokta yarıya (tohum 0; `run.py --wd 0
 --epochs 200 --lr_step 50 --suffix _expl_wd0_e200`; `raw/fcn_*_expl_wd0_e200.json`).
 
-| x | Girdi | Doğrulama RMSE (°) | Test RMSE (°) | 200. epokta |
+| x | Girdi | Doğrulama RMSE (°) | Test RMSE (°) | 200. epokta (eğilim: doğrulama RMSE'si) |
 |---|---|---|---|---|
 | 0 | açı sin/cos (D3) | 57.11 | 57.22 | hâlâ iyileşiyor (epok 150: 66.73) |
 | 0 | Re/Im | 59.03 | 59.01 | hâlâ iyileşiyor (epok 150: 66.89) |
@@ -75,18 +93,25 @@ eşleştiğini kendisi bulmak zorundadır. Bu bir mimari yatkınlık farkıdır;
 
 ## Yorum (patent sorusu açısından)
 
-1. **D3'ün sinir ağına göre:** Aynı veri, aynı kanal hatası ve aynı eğitim reçetesiyle buluş belirgin biçimde daha doğru
+1. **D3'ün sinir ağına göre:** Aynı veri, aynı kanal hatası ve aynı eğitim reçetesiyle (buluşun Adam reçetesi; D3 kendi
+   makalesinde SCG/LM kullanıyor) buluşun ağı öğreniyor, D3 ağı öğrenemiyor
    (ön kayıtlı kural sağlandı). Ancak D3 ağı daha uzun ve ağırlık sönümsüz eğitilince iyileşmeye devam ediyor; farkın
    büyüklüğü eğitim reçetesine bağlı ve kesin değildir.
 2. **D3'te açıklanan kapalı forma (Denklem 10) göre:** Buluş her düzeyde biraz daha kötü ve yaklaşık 40 kat daha yavaş.
    Vekilin "objektif teknik problem" tanımı (kusurlu kanal bilgisi altında doğruluk–gecikme ilişkisi) bakımından buluş,
    D3'ün kendisinde açıklanan eğitimsiz yönteme göre bir iyileşme sağlamıyor.
-3. **0,08 ms:** Patent raporunda çıkarım süresi olarak geçen değer, aynı ağın CPU'da tek örnek gecikmesi (0.75 ms)
-   değil; GPU'da toplu iş hacmidir.
+3. **0,08 ms:** Patent raporunda çıkarım süresi olarak geçen değer, tüm test kümesinin toplu tahmin süresinin örnek
+   sayısına bölünmesiyle elde edilmiş (GPU yapılandırılmış; kayıtlı çıktısı yok). Aynı ağın CPU'da tek örnek gecikmesi 0.75 ms.
 4. Bu veriler, buluş basamağı itirazını desteklemek için kullanılırsa 2. madde de birlikte sunulmalıdır; yalnızca
    1. maddeyi sunmak, D3'teki daha iyi yöntemi gizlemek olur.
 
-## Sınırlar
+## Sınırlar ve ön kayıttan sapmalar
+
+- Karar kuralında GA, kare-hata farkı yerine RMSE farkı üzerinden alındı (`analyze.py`). Karekök tekdüze olduğu için her
+  bootstrap örneğinin işareti aynı; "GA sıfırı dışlıyor" testi değişmez.
+- Eğitim gürültüsünün tohumu ön kayıttaki "1000·x-indeksi + epok" yerine kodda `1000·x-indeksi + epok + 100000·tohum`
+  (commit fc0dc05'ten beri, sonuçlardan önce). Aynı tohumlu kollar aynı gürültüyü görür; değerlendirme çekilişi (2026) herkes için ortak.
+- Kapalı form deterministiktir (üç tohumda aynı değer); D3 ayar seçimi yalnızca tohum 0'da yapıldı.
 
 - Veri, Makale 1 üretecinin NumPy aktarımı (`audit/scripts/m1_data.py`); MATLAB örnekleriyle aynı değil, aynı dağılımdan bağımsız çekiliş.
 - D3 MATLAB'da SCG/LM ile eğitiyor; burada her kol için aynı Adam reçetesi kullanıldı.
