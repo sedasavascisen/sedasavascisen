@@ -28,3 +28,45 @@ lstm_only_s0 ep 27 loss 0.50000 val 104.05 (20.5s)
 lstm_only_s0 ep 28 loss 0.50000 val 103.94 (24.2s)
 lstm_only_s0 ep 29 loss 0.50000 val 104.07 (35.1s)
 lstm_only_s0 ep 30 loss 0.50000 val 104.07 (44.4s)
+lstm_only_s0 ep 31 loss 0.50000 val 103.94 (55.5s)
+lstm_only_s0 ep 32 loss 0.50000 val 104.00 (63.1s)
+lstm_only_s0 ep 33 loss 0.50000 val 103.97 (69.1s)
+lstm_only_s0 ep 34 loss 0.50000 val 103.76 (78.3s)
+lstm_only_s0 ep 35 loss 0.50000 val 103.90 (87.6s)
+lstm_only_s0 ep 36 loss 0.50000 val 103.82 (96.0s)
+lstm_only_s0 ep 37 loss 0.50000 val 103.90 (105.7s)
+lstm_only_s0 ep 38 loss 0.50000 val 103.85 (113.8s)
+lstm_only_s0 ep 39 loss 0.50000 val 103.90 (121.6s)
+lstm_only_s0 ep 40 loss 0.50000 val 103.74 (147.1s)
+lstm_only_s0 ep 41 loss 0.50000 val 103.90 (166.6s)
+lstm_only_s0 ep 42 loss 0.50000 val 103.75 (168.9s)
+lstm_only_s0 ep 43 loss 0.50000 val 103.88 (182.9s)
+lstm_only_s0 ep 44 loss 0.50000 val 103.87 (198.4s)
+lstm_only_s0 ep 45 loss 0.50000 val 104.07 (212.2s)
+lstm_only_s0 ep 46 loss 0.50000 val 103.89 (222.5s)
+lstm_only_s0 ep 47 loss 0.50000 val 103.83 (239.8s)
+lstm_only_s0 ep 48 loss 0.50000 val 103.90 (246.8s)
+lstm_only_s0 ep 49 loss 0.50000 val 104.03 (251.8s)
+lstm_only_s0 ep 50 loss 0.50000 val 103.87 (274.4s)
+{
+ "tag": "lstm_only_s0",
+ "config": {
+  "arch": "lstm_only",
+  "seed": 0,
+  "epochs": 50,
+  "threads": 2
+ },
+ "params": 118402,
+ "commit": "8cc22bf1256271cc41248f07f34a909d6b3a3af1",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "test_rmse_deg": 103.87087218585195,
+ "sr5": 0.027786458333333333,
+ "p95_deg": 171.02115852102324,
+ "power_vs_label_db": -9.93114722550634,
+ "train_minutes": 58.01312719583511
+}

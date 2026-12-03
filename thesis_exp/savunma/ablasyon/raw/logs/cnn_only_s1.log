@@ -1,0 +1,72 @@
+cnn_only_s1 ep  1 loss 0.33404 val 34.64 (3.3s)
+cnn_only_s1 ep  2 loss 0.16494 val 20.06 (2.8s)
+cnn_only_s1 ep  3 loss 0.12904 val 13.95 (2.6s)
+cnn_only_s1 ep  4 loss 0.11352 val 11.79 (2.6s)
+cnn_only_s1 ep  5 loss 0.09500 val 11.25 (2.8s)
+cnn_only_s1 ep  6 loss 0.07742 val 9.43 (2.7s)
+cnn_only_s1 ep  7 loss 0.06838 val 8.75 (3.0s)
+cnn_only_s1 ep  8 loss 0.06551 val 9.38 (3.1s)
+cnn_only_s1 ep  9 loss 0.06088 val 8.01 (2.9s)
+cnn_only_s1 ep 10 loss 0.05992 val 7.79 (3.0s)
+cnn_only_s1 ep 11 loss 0.05820 val 7.51 (3.0s)
+cnn_only_s1 ep 12 loss 0.05691 val 6.92 (2.6s)
+cnn_only_s1 ep 13 loss 0.05741 val 7.50 (2.8s)
+cnn_only_s1 ep 14 loss 0.05522 val 6.89 (2.8s)
+cnn_only_s1 ep 15 loss 0.05613 val 7.04 (2.8s)
+cnn_only_s1 ep 16 loss 0.05314 val 5.96 (2.8s)
+cnn_only_s1 ep 17 loss 0.05295 val 5.99 (2.9s)
+cnn_only_s1 ep 18 loss 0.05198 val 6.12 (2.8s)
+cnn_only_s1 ep 19 loss 0.05116 val 5.92 (2.9s)
+cnn_only_s1 ep 20 loss 0.05123 val 6.06 (3.3s)
+cnn_only_s1 ep 21 loss 0.05267 val 6.20 (2.8s)
+cnn_only_s1 ep 22 loss 0.05168 val 5.68 (3.3s)
+cnn_only_s1 ep 23 loss 0.05137 val 5.66 (2.8s)
+cnn_only_s1 ep 24 loss 0.05095 val 6.06 (2.9s)
+cnn_only_s1 ep 25 loss 0.05157 val 5.87 (2.8s)
+cnn_only_s1 ep 26 loss 0.05004 val 5.52 (2.9s)
+cnn_only_s1 ep 27 loss 0.05174 val 5.72 (3.2s)
+cnn_only_s1 ep 28 loss 0.04991 val 5.94 (3.2s)
+cnn_only_s1 ep 29 loss 0.05197 val 5.96 (3.2s)
+cnn_only_s1 ep 30 loss 0.05037 val 5.47 (3.2s)
+cnn_only_s1 ep 31 loss 0.04895 val 5.27 (3.2s)
+cnn_only_s1 ep 32 loss 0.04882 val 5.35 (3.0s)
+cnn_only_s1 ep 33 loss 0.04839 val 5.57 (3.0s)
+cnn_only_s1 ep 34 loss 0.04927 val 5.20 (2.9s)
+cnn_only_s1 ep 35 loss 0.04859 val 5.31 (3.1s)
+cnn_only_s1 ep 36 loss 0.04870 val 5.26 (3.2s)
+cnn_only_s1 ep 37 loss 0.04810 val 5.33 (3.2s)
+cnn_only_s1 ep 38 loss 0.04829 val 5.39 (3.2s)
+cnn_only_s1 ep 39 loss 0.04806 val 5.05 (2.7s)
+cnn_only_s1 ep 40 loss 0.04850 val 5.21 (2.9s)
+cnn_only_s1 ep 41 loss 0.04785 val 5.36 (3.4s)
+cnn_only_s1 ep 42 loss 0.04755 val 5.21 (3.8s)
+cnn_only_s1 ep 43 loss 0.04813 val 5.36 (3.4s)
+cnn_only_s1 ep 44 loss 0.04963 val 5.14 (3.2s)
+cnn_only_s1 ep 45 loss 0.04734 val 5.21 (3.6s)
+cnn_only_s1 ep 46 loss 0.04682 val 4.99 (3.3s)
+cnn_only_s1 ep 47 loss 0.04777 val 5.07 (3.1s)
+cnn_only_s1 ep 48 loss 0.04766 val 4.79 (2.8s)
+cnn_only_s1 ep 49 loss 0.04697 val 4.94 (3.3s)
+cnn_only_s1 ep 50 loss 0.04636 val 5.04 (3.3s)
+{
+ "tag": "cnn_only_s1",
+ "config": {
+  "arch": "cnn_only",
+  "seed": 1,
+  "epochs": 50,
+  "threads": 2
+ },
+ "params": 13570,
+ "commit": "8cc22bf1256271cc41248f07f34a909d6b3a3af1",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "test_rmse_deg": 5.039695278620657,
+ "sr5": 0.8147083333333334,
+ "p95_deg": 8.140622808506476,
+ "power_vs_label_db": -0.018824952947695896,
+ "train_minutes": 2.526204291979472
+}
