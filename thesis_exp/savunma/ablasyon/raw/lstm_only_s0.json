@@ -1,0 +1,30 @@
+{
+ "tag": "lstm_only_s0",
+ "config": {
+  "arch": "lstm_only",
+  "seed": 0,
+  "epochs": 1,
+  "threads": 2
+ },
+ "params": 118402,
+ "commit": "ab710c1498dc31b8ae3a98d1615b369f9abafe40",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "test_rmse_deg": 103.88036396664815,
+ "sr5": 0.028260416666666666,
+ "p95_deg": 171.10319505491265,
+ "power_vs_label_db": -9.911947473299161,
+ "train_minutes": 0.16858089367548626,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.5003609949520657,
+   "val_rmse_deg": 103.87139720812222,
+   "sec": 9.629555940628052
+  }
+ ]
+}

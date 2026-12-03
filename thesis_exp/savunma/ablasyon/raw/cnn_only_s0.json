@@ -1,0 +1,30 @@
+{
+ "tag": "cnn_only_s0",
+ "config": {
+  "arch": "cnn_only",
+  "seed": 0,
+  "epochs": 1,
+  "threads": 2
+ },
+ "params": 13570,
+ "commit": "ab710c1498dc31b8ae3a98d1615b369f9abafe40",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "test_rmse_deg": 33.84212508941301,
+ "sr5": 0.264640625,
+ "p95_deg": 75.82874395407069,
+ "power_vs_label_db": -0.4118929904583371,
+ "train_minutes": 0.10585968097050985,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.34460906088352206,
+   "val_rmse_deg": 33.79320900743381,
+   "sec": 6.073020935058594
+  }
+ ]
+}

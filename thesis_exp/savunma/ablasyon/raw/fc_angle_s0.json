@@ -1,0 +1,30 @@
+{
+ "tag": "fc_angle_s0",
+ "config": {
+  "arch": "fc_angle",
+  "seed": 0,
+  "epochs": 1,
+  "threads": 2
+ },
+ "params": 470304,
+ "commit": "ab710c1498dc31b8ae3a98d1615b369f9abafe40",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "test_rmse_deg": 103.83961041857123,
+ "sr5": 0.027734375,
+ "p95_deg": 170.92728736410714,
+ "power_vs_label_db": -9.902206455485652,
+ "train_minutes": 0.021651073296864828,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 1.6461831881659372,
+   "val_rmse_deg": 103.73813023201892,
+   "sec": 1.213639259338379
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+cnn_only_s0 ep  1 loss 0.34461 val 33.79 (3.0s)
+cnn_only_s0 ep  2 loss 0.17543 val 21.16 (3.0s)
+cnn_only_s0 ep  3 loss 0.13482 val 14.83 (3.2s)
+cnn_only_s0 ep  4 loss 0.11939 val 12.56 (3.2s)
+cnn_only_s0 ep  5 loss 0.10446 val 11.73 (3.2s)

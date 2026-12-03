@@ -1,0 +1,30 @@
+{
+ "tag": "fc_sincos_s0",
+ "config": {
+  "arch": "fc_sincos",
+  "seed": 0,
+  "epochs": 1,
+  "threads": 2
+ },
+ "params": 478528,
+ "commit": "ab710c1498dc31b8ae3a98d1615b369f9abafe40",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "test_rmse_deg": 103.782180300038,
+ "sr5": 0.02790625,
+ "p95_deg": 170.97169115218608,
+ "power_vs_label_db": -10.093750710293317,
+ "train_minutes": 0.021695041656494142,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.5015625894069672,
+   "val_rmse_deg": 103.51648551153743,
+   "sec": 1.2079312801361084
+  }
+ ]
+}
