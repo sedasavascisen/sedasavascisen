@@ -1,1 +1,72 @@
 lstm_only_s1 ep  1 loss 0.50021 val 103.72 (6.4s)
+lstm_only_s1 ep  2 loss 0.50005 val 104.09 (5.5s)
+lstm_only_s1 ep  3 loss 0.50004 val 103.98 (4.7s)
+lstm_only_s1 ep  4 loss 0.50003 val 104.06 (4.5s)
+lstm_only_s1 ep  5 loss 0.50002 val 103.73 (4.5s)
+lstm_only_s1 ep  6 loss 0.50001 val 104.05 (4.4s)
+lstm_only_s1 ep  7 loss 0.50001 val 104.06 (4.5s)
+lstm_only_s1 ep  8 loss 0.50001 val 104.03 (4.1s)
+lstm_only_s1 ep  9 loss 0.50001 val 104.04 (4.4s)
+lstm_only_s1 ep 10 loss 0.50001 val 103.73 (4.2s)
+lstm_only_s1 ep 11 loss 0.50000 val 103.86 (4.3s)
+lstm_only_s1 ep 12 loss 0.50000 val 104.05 (4.1s)
+lstm_only_s1 ep 13 loss 0.50001 val 103.73 (4.4s)
+lstm_only_s1 ep 14 loss 0.50000 val 104.02 (4.3s)
+lstm_only_s1 ep 15 loss 0.50000 val 103.79 (4.4s)
+lstm_only_s1 ep 16 loss 0.50000 val 103.85 (4.6s)
+lstm_only_s1 ep 17 loss 0.50000 val 104.06 (4.6s)
+lstm_only_s1 ep 18 loss 0.50000 val 103.84 (4.6s)
+lstm_only_s1 ep 19 loss 0.50000 val 104.09 (4.6s)
+lstm_only_s1 ep 20 loss 0.50000 val 103.87 (4.6s)
+lstm_only_s1 ep 21 loss 0.50000 val 104.06 (4.6s)
+lstm_only_s1 ep 22 loss 0.50000 val 103.94 (5.7s)
+lstm_only_s1 ep 23 loss 0.50000 val 103.78 (6.5s)
+lstm_only_s1 ep 24 loss 0.50000 val 103.81 (10.8s)
+lstm_only_s1 ep 25 loss 0.50000 val 103.79 (15.7s)
+lstm_only_s1 ep 26 loss 0.50000 val 103.93 (22.4s)
+lstm_only_s1 ep 27 loss 0.50000 val 103.81 (39.9s)
+lstm_only_s1 ep 28 loss 0.50000 val 104.06 (63.8s)
+lstm_only_s1 ep 29 loss 0.50000 val 104.02 (84.8s)
+lstm_only_s1 ep 30 loss 0.50000 val 103.86 (102.6s)
+lstm_only_s1 ep 31 loss 0.50000 val 103.74 (112.6s)
+lstm_only_s1 ep 32 loss 0.50000 val 104.07 (118.3s)
+lstm_only_s1 ep 33 loss 0.50000 val 103.73 (126.6s)
+lstm_only_s1 ep 34 loss 0.50000 val 103.72 (133.4s)
+lstm_only_s1 ep 35 loss 0.50000 val 103.92 (135.9s)
+lstm_only_s1 ep 36 loss 0.50000 val 103.83 (135.7s)
+lstm_only_s1 ep 37 loss 0.50000 val 103.76 (134.0s)
+lstm_only_s1 ep 38 loss 0.50000 val 103.82 (140.1s)
+lstm_only_s1 ep 39 loss 0.50000 val 104.07 (152.2s)
+lstm_only_s1 ep 40 loss 0.50000 val 103.73 (152.0s)
+lstm_only_s1 ep 41 loss 0.50000 val 103.81 (153.5s)
+lstm_only_s1 ep 42 loss 0.50000 val 104.03 (153.5s)
+lstm_only_s1 ep 43 loss 0.50000 val 103.80 (161.3s)
+lstm_only_s1 ep 44 loss 0.50000 val 103.87 (166.3s)
+lstm_only_s1 ep 45 loss 0.50000 val 104.07 (175.9s)
+lstm_only_s1 ep 46 loss 0.50000 val 103.87 (172.9s)
+lstm_only_s1 ep 47 loss 0.50000 val 103.81 (173.0s)
+lstm_only_s1 ep 48 loss 0.50000 val 103.88 (166.4s)
+lstm_only_s1 ep 49 loss 0.50000 val 103.88 (181.2s)
+lstm_only_s1 ep 50 loss 0.50000 val 104.06 (171.2s)
+{
+ "tag": "lstm_only_s1",
+ "config": {
+  "arch": "lstm_only",
+  "seed": 1,
+  "epochs": 50,
+  "threads": 4
+ },
+ "params": 118402,
+ "commit": "a7d55949f6f02c65822699c6c0072a1558f556d1",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "test_rmse_deg": 103.92747905490572,
+ "sr5": 0.02746875,
+ "p95_deg": 171.0324298882217,
+ "power_vs_label_db": -9.991151752319533,
+ "train_minutes": 57.942513012886046
+}
