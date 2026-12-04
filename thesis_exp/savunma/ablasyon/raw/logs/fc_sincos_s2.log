@@ -1,0 +1,72 @@
+fc_sincos_s2 ep  1 loss 0.50147 val 103.77 (1.2s)
+fc_sincos_s2 ep  2 loss 0.49983 val 103.22 (1.0s)
+fc_sincos_s2 ep  3 loss 0.49946 val 102.91 (1.0s)
+fc_sincos_s2 ep  4 loss 0.49876 val 102.33 (1.1s)
+fc_sincos_s2 ep  5 loss 0.49775 val 101.85 (1.1s)
+fc_sincos_s2 ep  6 loss 0.49634 val 100.83 (1.1s)
+fc_sincos_s2 ep  7 loss 0.49302 val 99.11 (1.1s)
+fc_sincos_s2 ep  8 loss 0.48368 val 96.51 (0.9s)
+fc_sincos_s2 ep  9 loss 0.46871 val 93.70 (1.1s)
+fc_sincos_s2 ep 10 loss 0.45503 val 90.51 (1.2s)
+fc_sincos_s2 ep 11 loss 0.44267 val 88.21 (1.2s)
+fc_sincos_s2 ep 12 loss 0.43331 val 85.70 (1.1s)
+fc_sincos_s2 ep 13 loss 0.42603 val 84.01 (1.0s)
+fc_sincos_s2 ep 14 loss 0.41943 val 82.51 (1.0s)
+fc_sincos_s2 ep 15 loss 0.41456 val 81.73 (1.0s)
+fc_sincos_s2 ep 16 loss 0.40736 val 80.62 (1.0s)
+fc_sincos_s2 ep 17 loss 0.40417 val 80.30 (1.1s)
+fc_sincos_s2 ep 18 loss 0.40278 val 79.95 (0.9s)
+fc_sincos_s2 ep 19 loss 0.40180 val 79.87 (1.0s)
+fc_sincos_s2 ep 20 loss 0.40089 val 80.04 (1.1s)
+fc_sincos_s2 ep 21 loss 0.39989 val 79.90 (1.1s)
+fc_sincos_s2 ep 22 loss 0.39893 val 79.78 (1.1s)
+fc_sincos_s2 ep 23 loss 0.39797 val 79.68 (1.1s)
+fc_sincos_s2 ep 24 loss 0.39747 val 79.41 (1.2s)
+fc_sincos_s2 ep 25 loss 0.39694 val 79.33 (1.0s)
+fc_sincos_s2 ep 26 loss 0.39628 val 79.29 (1.1s)
+fc_sincos_s2 ep 27 loss 0.39555 val 79.49 (1.2s)
+fc_sincos_s2 ep 28 loss 0.39536 val 79.43 (1.3s)
+fc_sincos_s2 ep 29 loss 0.39465 val 79.10 (1.4s)
+fc_sincos_s2 ep 30 loss 0.39396 val 78.93 (1.4s)
+fc_sincos_s2 ep 31 loss 0.39099 val 78.49 (1.5s)
+fc_sincos_s2 ep 32 loss 0.38994 val 78.43 (1.5s)
+fc_sincos_s2 ep 33 loss 0.38950 val 78.36 (1.4s)
+fc_sincos_s2 ep 34 loss 0.38887 val 78.42 (1.5s)
+fc_sincos_s2 ep 35 loss 0.38855 val 78.18 (1.5s)
+fc_sincos_s2 ep 36 loss 0.38804 val 78.19 (1.6s)
+fc_sincos_s2 ep 37 loss 0.38768 val 77.99 (1.5s)
+fc_sincos_s2 ep 38 loss 0.38719 val 77.86 (1.5s)
+fc_sincos_s2 ep 39 loss 0.38659 val 77.81 (1.6s)
+fc_sincos_s2 ep 40 loss 0.38637 val 77.76 (2.0s)
+fc_sincos_s2 ep 41 loss 0.38617 val 77.68 (1.6s)
+fc_sincos_s2 ep 42 loss 0.38613 val 77.86 (1.7s)
+fc_sincos_s2 ep 43 loss 0.38567 val 77.82 (1.8s)
+fc_sincos_s2 ep 44 loss 0.38568 val 77.82 (2.0s)
+fc_sincos_s2 ep 45 loss 0.38555 val 77.71 (2.3s)
+fc_sincos_s2 ep 46 loss 0.38388 val 77.40 (1.9s)
+fc_sincos_s2 ep 47 loss 0.38327 val 77.41 (2.0s)
+fc_sincos_s2 ep 48 loss 0.38305 val 77.39 (2.2s)
+fc_sincos_s2 ep 49 loss 0.38275 val 77.38 (2.3s)
+fc_sincos_s2 ep 50 loss 0.38295 val 77.33 (2.3s)
+{
+ "tag": "fc_sincos_s2",
+ "config": {
+  "arch": "fc_sincos",
+  "seed": 2,
+  "epochs": 50,
+  "threads": 2
+ },
+ "params": 478528,
+ "commit": "f12c16bd8ac8d32272f9f6b152ab7fcf5cf48939",
+ "data": "audit/raw/data/m1_N32_n40000_seed42.npz (audit/scripts/m1_data.py, seed 42); split 70/15/15 seed 42",
+ "n": {
+  "train": 28000,
+  "val": 6000,
+  "test": 6000
+ },
+ "test_rmse_deg": 77.29481263359817,
+ "sr5": 0.09541145833333334,
+ "p95_deg": 159.76102184489244,
+ "power_vs_label_db": -6.182360082046054,
+ "train_minutes": 1.144492236773173
+}
