@@ -1,0 +1,22 @@
+{
+ "standard_speeds_grid": {
+  "neighbours_ms": [
+   75.0,
+   80.0
+  ],
+  "weight_on_hi": 0.9600000000000023,
+  "exact": 5.174117088317871,
+  "interpolated": 5.17713357925415,
+  "diff": 0.0030164909362788705
+ },
+ "sensitivity_grid": {
+  "neighbours_ms": [
+   75.0,
+   100.0
+  ],
+  "weight_on_hi": 0.19200000000000045,
+  "exact": 5.174117088317871,
+  "interpolated": 5.241046360015869,
+  "diff": 0.06692927169799834
+ }
+}

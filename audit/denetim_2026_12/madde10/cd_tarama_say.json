@@ -1,0 +1,8 @@
+{
+ "N": 32,
+ "grid": 16,
+ "obj_calls": 3073,
+ "sweeps_executed": 6.0,
+ "cd_ms": 880.784626000036,
+ "ms_per_executed_sweep": 146.79743766667266
+}

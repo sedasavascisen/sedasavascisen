@@ -1,0 +1,21 @@
+{
+ "published": {
+  "total": 822976,
+  "per_module": {
+   "cnn": 13440,
+   "lstm": 231424,
+   "lstm_proj": 8256,
+   "fc": 569856
+  }
+ },
+ "tez_pytorch": {
+  "total": 728128,
+  "per_module": {
+   "cnn": 13440,
+   "lstm1": 99328,
+   "lstm2": 49664,
+   "fc": 565696
+  }
+ },
+ "tez_single_lstm_bias": 727360
+}
