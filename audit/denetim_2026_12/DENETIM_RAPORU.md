@@ -34,7 +34,15 @@
 | 7 | CNN-Transformer gecikmesi | 1,1 ms (tez) | Makalede üç farklı değer var: 0,11 ms (Tablo 3, 6), 1,1 ms (Şekil 1, Tablo 8 notu), 0,17 ms (§3.2.1). Ölçüm çıktısı kayıtlı değil | BELİRSİZ | makale PDF; `transformer_baseline.m:101-103` |
 | 8 | 0,08 ms (i7-9700K CPU, tek ileri geçiş) | 0,08 ms | İki betik de toplu tahmin süresini örnek sayısına bölüyor. MATLAB ortamı GPU'ya ayarlı; README "Expected output (N=32, GPU)" diyor. Aynı ağ CPU'da, tek iş parçacığıyla, tek örnekte 0,64 ms | TUTARSIZ | `train_cnn_lstm.py:266-283`; `theta_NN_multioutput.m:91,101-103`; `m1_gecikme.json` |
 | 9 | Ölçeklenebilirlik 0,08 / 0,16 / 0,32 / 0,64 ms | ölçülmüş | Değerler betiklere elle yazılmış; tam ×2 artış bir hesap, ölçüm değil. Gizli boyut kuralı N = 64 ve 256'da belirsiz (log₂ tam .5) | TUTARSIZ | `Scalability Analysis.m.txt:10-21`; `scalability_analysis_zip.m:9-18` |
-| 10 | İkinci aşama | — | Ayrıntısı §2.10'da | — | `madde10/MADDE10.md` |
+| 10.1 | Adam gecikmesi (Çizelge 6.6) | L × 1,664; L = 12 → 20,0 | L × 13,3/8 = 1,6625 ms/adım (12 × 1,6625 = 19,95 → 20,0). SU-average başlangıcı (0,42 ms) eklenmiyor; Denklem 5.13 ve EK-1 ekliyor | TUTARSIZ | `thesis_exp/makale2_revizyon/make_paper_assets.py:62-71` |
+| 10.2 | CD tarama süresi | 880,8 ms / 8 = 110,1; Çizelge 5.2'de 107 | 880,8 ms, erken duran tek senaryonun ölçümü ve 6 tarama içeriyor (146,8 ms/tarama). 107 ms ayrı bir ölçüm: 1 taramalık bütçe, 10 senaryo (106,74) | TUTARSIZ | `ris_mu/mumiso/baselines.py:207`; `madde10/cd_tarama_say.json`; `results/mumiso_cd_budget.json` |
+| 10.3 | T₀ | kural 0,30; yaşlanma 0,42 | 0,30 `rule.py:12`'de sabit; geniş bant 0,2967 (yeniden ölçüm); 0,4227 yaşlanma tablosunda Adam'a eklenmiyor | TUTARSIZ (etkisi küçük) | `thesis_exp/tasarim_kurali/rule.py:12` |
+| 10.4 | Statik küme (4200/900/900, 600 test) | — | 400'lük Adam doğrulama kümesi, öğrenilen ağın 500'lük kümesinin alt kümesi. 600 betik varsayılanı; gerekçesi bulunamadı | TUTARLI (gerekçe eksik) | `madde10/MADDE10.md` §4 |
+| 10.5 | EK-1: ön kodlayıcı ve gecikme | "taze ZF"; (1, 4) 5,3 mü 5,4 mü | "zf" adıyla MMSE düzenlileştirmeli RZF kullanılıyor (λ = Kσ²/P). (1, 4) gecikmesi uydurmadan 5,346 → 5,3 ms; ölçülen 5,39 kullanılmıyor. Başlangıç süresi iki kez sayılıyor. Dar bant en iyisi tohum 12'de seçiliyor | TUTARSIZ | `ris_mu/mumiso/system.py:236,241`; `thesis_exp/genis_bant/run.py:52,75` |
+| 10.6 | İnce ızgara (40 ms'ye kadar 0,5 ms) | L = 48 ≈ 80 ms | 40 ms'den sonra 45–100 ms arası 5 ms adım; L = 48 (79,8 ms), 75 ile 80 ms arasında doğrusal ara değerleme (ağırlık 0,96). Tam değere fark 0,0003 b/s/Hz | TUTARSIZ (tanım eksik) | `madde10/l48_interp.json` |
+| 10.7 | Şekil 6.7a, ×0,96 | model ×0,96 | İki depoda da 0,96 çarpanı yok; makaledeki model eğrisi kapalı formla aynı. Tezin şekil betiği depoda yok. (10.6'daki 0,96 bir ara değerleme ağırlığı; ilgisi olabilir, doğrulanamadı) | BELİRSİZ | `madde10/MADDE10.md` §7 |
+| 10.8 | Ek kayıp, LoS'ta negatif | 6 m'de ≈ −2,1 dB | Sıfırda kırpılmıyor: 6 m'de −2,101 dB | TUTARLI | `release/ris-latency-mobility/ris_mu/pathloss.py:108` |
+| 10.9 | Tohum 11/12/13, tekrarlanabilirlik | sabit | `default_rng(seed)`; kısa tarama aynı süreçte iki kez ve ayrı süreçte koşturuldu, SHA-256 aynı | TUTARLI | `ris_mu/channel.py:97`; `madde10/ayri_surec.json` |
 
 ## 2. Ayrıntı
 
@@ -232,7 +240,14 @@ Tek örnek ölçümü (`audit/raw/step4_latency.json`, sabit gizli boyut): 0,80 
 
 ### 2.10 İkinci aşama
 
-`audit/denetim_2026_12/madde10/MADDE10.md` dosyasında; özet aşağıda (ajan raporu geldikten sonra eklenecek).
+Ayrıntı, kod alıntıları ve komut çıktıları: `audit/denetim_2026_12/madde10/MADDE10.md`. Bu madde ayrı bir alt ajanla yapıldı. Üç ana bulgusu ayrıca elle kontrol edildi:
+- `make_paper_assets.py:62`: `MS_PER_STEP = 13.3 / 8`.
+- `cd_tarama_say.json`: `sweeps_executed: 6.0`, `ms_per_executed_sweep: 146.80`.
+- `system.py:236`: `lam = K * noise_var / pt`.
+
+Denetimden önce `scripts/audit_claims.py --all` 126/126 verdi. Tez metni depoda olmadığı için "tezdeki değer" sütunu görev tanımındaki alıntılardan alındı.
+
+**Ek gözlem:** `results/mumiso_mobility_latency.json` ölçümünde 5 turun son 3'ü, 0,5'in üstündeki yükte koşmuş (0,59 / 0,73 / 0,81; bitişte 0,86). CLAUDE.md bu ölçümün boş makinede yapılmasını istiyor.
 
 ## 3. Bulunamayanlar
 
@@ -258,6 +273,12 @@ Tek örnek ölçümü (`audit/raw/step4_latency.json`, sabit gizli boyut): 0,80 
 - **3,95° ve %29,9:** Kaynağı olmadığı için kaldırılmalı. Yerine ölçülmüş gösterim karşılaştırması konmalı (tez §6.4).
 - **Çizelge 6.1'deki klasik yöntemler:** Etiket RMSE'si yerine alınan güç (dB) ya da ortak fazdan bağımsız RMSE verilmeli. *"Klasik yöntemler doğrudan bağlantıya hizalanmış optimuma yakınsadığından etikete göre RMSE ortak bir faz kaymasını cezalandırır; ortak faz çıkarıldığında CD (I = 5) 1,1°, alınan güçte etiketten 2,1 dB üstündür."*
 - **Gecikmeler (0,08 ms, Transformer, ölçeklenebilirlik):** Ölçülmüş tek örnek değerleriyle değiştirilmeli ya da toplu iş hacmi olduğu açıkça yazılmalı.
+- **İkinci aşama:**
+  - *"Adam-L gecikmesi L·1,6625 ms alınmıştır; SU-average başlangıcı (0,42 ms) eklenmemiştir."*
+  - *"CD süresi (880,8 ms), erken duran varsayılan çağrının tek senaryodaki medyanıdır (6 tarama); tek taramalık bütçe ayrıca ölçülmüştür: 107 ms, 10 senaryo."*
+  - *"T₀, tasarım kuralında ve geniş bantta 0,30 ms, yaşlanma tablosunda 0,42 ms alınmıştır."*
+  - *"Geniş bantta MMSE düzenlileştirmeli ZF kullanılmıştır; (K_opt = 1, L = 4) gecikmesi 5,35 ms'dir ve başlangıç süresini iki kez içerir."*
+  - *"Izgara 40 ms'ye kadar 0,5 ms, 45–100 ms arasında 5 ms adımlıdır; L = 48 değeri 75 ve 80 ms noktaları arasında ara değerlemeyle bulunmuştur."*
 
 **Kod** (yalnızca istenirse, `denetim-2026-12` dalında):
 - `kstest(theta_normalized, 'CDF', makedist('Uniform',0,1))`.
@@ -272,4 +293,5 @@ Tek örnek ölçümü (`audit/raw/step4_latency.json`, sabit gizli boyut): 0,80 
 - **KS:** *"Koddaki çağrı yanlış dağılıma karşı sınıyordu. Doğru testle p = 0,85; ama bu sonuç tanım gereği beklendiği için bir doğrulama değeri taşımıyor."*
 - **Mimari:** *"Yayımlanan PyTorch dosyası, sonuçları üreten MATLAB modelinden farklıydı. Tezde 2,77°'yi üreten modeli ve gerçek parametre sayısını veriyorum."*
 - **Klasik yöntemler:** *"Klasik yöntemler etiketten daha iyi bir çözüme gidiyor. Etikete göre RMSE bunu ceza olarak gösterdiği için karşılaştırmayı alınan güçle yapıyorum. Bu ölçütte CD önde. Birinci aşamanın katkısı, en iyi yöntem olmak değil; faz süreksizliğini sin/cos gösterimiyle gidermektir."*
+- **İkinci aşama:** *"Bu farklar gecikme hesabının tanımıyla ilgili, sonuçları değiştirmiyor: başlangıç süresi eklense Adam-12 20,4 ms olur, sıralama ve en iyi adım sayısı aynı kalır. Tezde tanımları açıkça yazdım."* Not: bu cümledeki "sıralama aynı kalır" iddiası ayrıca sınanmadı; savunmadan önce kontrol edilmeli.
 - **Gecikme:** *"0,08 ms bir toplu iş hacmiydi. Tek örnek gecikmesi CPU'da yaklaşık 0,6–0,8 ms. İkinci aşamanın asıl katkısı da gecikmeyi böyle tutarlı biçimde ölçmektir."*
