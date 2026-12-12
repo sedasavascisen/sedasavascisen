@@ -41,7 +41,7 @@
 | 10.5 | EK-1: ön kodlayıcı ve gecikme | "taze ZF"; (1, 4) 5,3 mü 5,4 mü | "zf" adıyla MMSE düzenlileştirmeli RZF kullanılıyor (λ = Kσ²/P). (1, 4) gecikmesi uydurmadan 5,346 → 5,3 ms; ölçülen 5,39 kullanılmıyor. Başlangıç süresi iki kez sayılıyor. Dar bant en iyisi tohum 12'de seçiliyor | TUTARSIZ | `ris_mu/mumiso/system.py:236,241`; `thesis_exp/genis_bant/run.py:52,75` |
 | 10.6 | İnce ızgara (40 ms'ye kadar 0,5 ms) | L = 48 ≈ 80 ms | 40 ms'den sonra 45–100 ms arası 5 ms adım; L = 48 (79,8 ms), 75 ile 80 ms arasında doğrusal ara değerleme (ağırlık 0,96). Tam değere fark 0,0003 b/s/Hz | TUTARSIZ (tanım eksik) | `madde10/l48_interp.json` |
 | 10.7 | Şekil 6.7a, ×0,96 | model ×0,96 | İki depoda da 0,96 çarpanı yok; makaledeki model eğrisi kapalı formla aynı. Tezin şekil betiği depoda yok. (10.6'daki 0,96 bir ara değerleme ağırlığı; ilgisi olabilir, doğrulanamadı) | BELİRSİZ | `madde10/MADDE10.md` §7 |
-| 10.8 | Ek kayıp, LoS'ta negatif | 6 m'de ≈ −2,1 dB | Sıfırda kırpılmıyor: 6 m'de −2,101 dB | TUTARLI | `release/ris-latency-mobility/ris_mu/pathloss.py:108` |
+| 10.8 | Ek kayıp, LoS'ta negatif | 6 m'de ≈ −2,1 dB | Sıfırda kırpılmıyor: 6 m'de −2,101 dB | TUTARLI | `ris_mu/pathloss.py:108` |
 | 10.9 | Tohum 11/12/13, tekrarlanabilirlik | sabit | `default_rng(seed)`; kısa tarama aynı süreçte iki kez ve ayrı süreçte koşturuldu, SHA-256 aynı | TUTARLI | `ris_mu/channel.py:97`; `madde10/ayri_surec.json` |
 
 ## 2. Ayrıntı
