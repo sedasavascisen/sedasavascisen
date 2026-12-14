@@ -1,0 +1,87 @@
+[
+ {
+  "kontrol": "P1: L_PA(theta, theta) = 0 (kod)",
+  "gecti": true,
+  "ayrinti": "0.00e+00"
+ },
+ {
+  "kontrol": "P1: L_PA(theta + 2pi) = L_PA(theta) (kod)",
+  "gecti": true,
+  "ayrinti": ""
+ },
+ {
+  "kontrol": "P1: tez tanimiyla +-179 deg (Delta = 2 deg) ~ 0.0012 rad^2",
+  "gecti": true,
+  "ayrinti": "tez 0.001218"
+ },
+ {
+  "kontrol": "P1: kodun degeri tez tanimina esit",
+  "gecti": false,
+  "ayrinti": "kod 0.000609, oran kod/tez = 0.5000"
+ },
+ {
+  "kontrol": "P1: kayip izdusumden (Denklem 4.11) sonra mi hesaplaniyor",
+  "gecti": false,
+  "ayrinti": "ham 1.5028, izdusumlu 0.9838"
+ },
+ {
+  "kontrol": "P2: atan2 olcekten bagimsiz; izdusumlu ve izdusumsuz theta^ ayni",
+  "gecti": true,
+  "ayrinti": ""
+ },
+ {
+  "kontrol": "P2: cikti 2N, ilk N sin, sonraki N cos",
+  "gecti": true,
+  "ayrinti": ""
+ },
+ {
+  "kontrol": "P2: theta^ (-pi, pi] araliginda",
+  "gecti": true,
+  "ayrinti": ""
+ },
+ {
+  "kontrol": "P3: min kullanicilar (K) uzerinden",
+  "gecti": true,
+  "ayrinti": ""
+ },
+ {
+  "kontrol": "P3: faz, gecikme sonundaki kanalda degerlendiriliyor (H(tau) != H(0))",
+  "gecti": true,
+  "ayrinti": ""
+ },
+ {
+  "kontrol": "P3: izgara noktasinda ara degerleme tam deger verir",
+  "gecti": true,
+  "ayrinti": ""
+ },
+ {
+  "kontrol": "P4: T0 = 0.30 ms",
+  "gecti": true,
+  "ayrinti": ""
+ },
+ {
+  "kontrol": "P4: aday kume tezle ayni",
+  "gecti": true,
+  "ayrinti": ""
+ },
+ {
+  "kontrol": "P4: kalibrasyon tohumu 12, 1.5 m/s",
+  "gecti": true,
+  "ayrinti": ""
+ },
+ {
+  "kontrol": "P4: W = 0 icin psi_bar = psi",
+  "gecti": true,
+  "ayrinti": ""
+ },
+ {
+  "kontrol": "P4: L^ = argmax R^(L) adaylar arasinda",
+  "gecti": true,
+  "ayrinti": "L^ = 5"
+ },
+ {
+  "kontrol": "P4: R^(L) = R_taban + (r0 - R_taban) psi(f_d tau), tau = L dT + T0",
+  "gecti": true,
+  "ayrinti": ""
+ }
+]
