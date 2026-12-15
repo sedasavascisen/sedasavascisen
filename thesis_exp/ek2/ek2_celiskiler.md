@@ -37,7 +37,7 @@ def phase_aware_loss(y_pred, y_true):
 - Yani tez ile kod farklı bir büyüklüğü en küçüklüyor. Ham çıktıdaki kayıp, (ŝ, ĉ)'yi birim çembere de çekiyor.
 
 **Seçenekler**
-- **(a) Önerilen:** Tez metnini şöyle düzelt: *"L_PA = (1/(2BN)) Σ_s Σ_n [(ŝ_{s,n} − sin θ*_{s,n})² + (ĉ_{s,n} − cos θ*_{s,n})²]; kayıp ağın ham çıktısı (ŝ, ĉ) üzerinde, izdüşümden önce hesaplanır."* Yeniden eğitim gerekmez.
+- **(a) Önerilen (uygulandı, `ek2_parcalar.md` P1):** Denklem 4.22'yi ve 1/(BN) çarpanını koru; yalnızca kaybın ham çıktı üzerinde hesaplandığını yaz ve kodun ölçeğini bir dipnotla belirt: *"L_PA = (1/(BN)) Σ_s Σ_n [(ŝ_{s,n} − sin θ*_{s,n})² + (ĉ_{s,n} − cos θ*_{s,n})²]; kayıp ağın ham çıktısı (ŝ, ĉ) üzerinde, Denklem 4.11'deki izdüşümden önce hesaplanır. Uygulamada ortalama 2BN öğe üzerinden alındığından kodun değeri L_PA/2'dir; sabit çarpan en küçükleyiciyi değiştirmez."* Bu yolla Şekil 2.5 notundaki 0,0012 rad² değeri (Δ = 2°, birim vektörler) geçerliliğini korur. Yeniden eğitim gerekmez.
 - **(b)** Kodu izdüşümlü kayıpla değiştirip yeniden eğit. Sonuçlar değişir; MATLAB'da da yapılması gerekir. Savunmaya 10 gün kala önermiyorum.
 
 ## 2. P2: İzdüşüm ve faz geri kazanımı (Denklem 4.10 ve 4.11)
@@ -57,7 +57,7 @@ THETA_pred(i,:) = atan2(Ypred{i}(1,:), Ypred{i}(2,:));   % satır 1: sin, satır
   - MATLAB: eleman başına [sin; cos].
 
 **Seçenekler**
-- **(a) Önerilen:** Tez metnini şöyle düzelt: *"θ̂ = atan2(ŝ, ĉ). atan2 pozitif ölçekten bağımsız olduğundan Denklem 4.11'deki izdüşüm θ̂'yı değiştirmez ve uygulamada ayrıca yapılmaz."* Bu cümleyle P2 eke konabilir.
+- **(a) Önerilen (uygulandı, `ek2_parcalar.md` P2):** Tez metnini şöyle düzelt: *"θ̂ = atan2(ŝ, ĉ). atan2 pozitif ölçekten bağımsız olduğundan Denklem 4.11'deki izdüşüm θ̂'yı değiştirmez ve uygulamada ayrıca yapılmaz."* Bu cümleyle P2 eke konabilir.
 - **(b)** İzdüşümü koda ekle. Sonuç değişmez, ama yayımlanan kod değişmiş olur.
 
 ## 3. P5: Periyodik denetleyici (Bölüm 5.5, Denklem 5.14)
@@ -75,7 +75,7 @@ Faz, anlık görüntüden t_p + L·ΔT sonra uygulanıyor (`busy = t_p + L * MS_
 - pilot süresi paydadan çıkarılır: koda aykırı ve pilot bedelini gizler.
 
 **Seçenekler**
-- **(a) Önerilen:** Tez metnini şöyle düzelt: *"Pilot aralıklarında veri iletilmez ve bu aralıklarda hız sıfır alınır; pencere ortalaması pilot süresini de içeren pencerenin tamamı üzerinden hesaplanır."* Bu cümleyle P5 eke konabilir.
+- **(a) Önerilen (uygulandı, `ek2_parcalar.md` P5):** Tez metnini şöyle düzelt: *"Pilot aralıklarında veri iletilmez ve bu aralıklarda hız sıfır alınır; pencere ortalaması pilot süresini de içeren pencerenin tamamı üzerinden hesaplanır."* Bu cümleyle P5 eke konabilir.
 - **(b)** Pilot süresini paydadan çıkar. Bu, pilot bedelini azaltır ve Çizelge 6.8 değişir. Önermiyorum.
 
 ## 4. İstemdeki diğer kontroller
@@ -83,5 +83,5 @@ Faz, anlık görüntüden t_p + L·ΔT sonra uygulanıyor (`busy = t_p + L * MS_
 - **Değerlendirme kümeleri:** Önceki denetimde bulunan 900 / 600 farkı çözülmedi.
   - Statik küme 4200 / 900 / 900 bölünmüş, sonuçlar 600 test senaryosunda raporlanıyor. 600, betik varsayılanı; gerekçesi kayıtlı değil.
   - Adam'ın ayarlandığı 400 doğrulama senaryosu, öğrenilmiş ağın 500 senaryoluk kümesinin alt kümesi (`audit/denetim_2026_12/madde10/MADDE10.md` §4).
-  - Tezde şöyle yazılabilir: *"Sonuçlar 900 test senaryosunun ilk 600'ünde raporlanmıştır."* Kesin anlamı Çizelge 5.1 ile karşılaştırılarak doğrulanmalı.
+  - Tezde şöyle yazılabilir: *"Sonuçlar 900 test senaryosunun ilk 600'ünde raporlanmıştır."* Kodda doğrulandı: rapor `ev = te[:a.eval_n]` ile 900'lük test bölmesinin ilk 600 senaryosunda, `--eval-n 600` varsayılanıyla (`scripts/mumiso_equal_step.py:74, 107`). Gerekçesi kayıtlı değil; tezde "betik varsayılanı" olarak yazılmalı.
 - **Tohumlar:** Kalibrasyon 12 ve sınama 13 (`thesis_exp/tasarim_kurali/`) tutarlı. EK-1'de seçim 12, raporlama 11 tohumuyla yapılıyor (`thesis_exp/genis_bant/REPORT.md`). Tezde "EK-1 için 11" yazıyorsa seçimin 12'de yapıldığı da belirtilmeli.

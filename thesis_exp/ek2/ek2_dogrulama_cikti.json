@@ -15,14 +15,19 @@
   "ayrinti": "tez 0.001218"
  },
  {
-  "kontrol": "P1: kodun degeri tez tanimina esit",
+  "kontrol": "P1 (orijinal tez tanimi, bilgi): kodun degeri tez tanimina esit",
   "gecti": false,
   "ayrinti": "kod 0.000609, oran kod/tez = 0.5000"
  },
  {
-  "kontrol": "P1: kayip izdusumden (Denklem 4.11) sonra mi hesaplaniyor",
+  "kontrol": "P1 (orijinal tez tanimi, bilgi): kayip izdusumden sonra mi hesaplaniyor",
   "gecti": false,
   "ayrinti": "ham 1.5028, izdusumlu 0.9838"
+ },
+ {
+  "kontrol": "P1 (onerilen tez metni): kod = L_PA/2, L_PA ham cikti (s^, c^) uzerinde",
+  "gecti": true,
+  "ayrinti": "L_PA 3.005502, kod 1.502751"
  },
  {
   "kontrol": "P2: atan2 olcekten bagimsiz; izdusumlu ve izdusumsuz theta^ ayni",

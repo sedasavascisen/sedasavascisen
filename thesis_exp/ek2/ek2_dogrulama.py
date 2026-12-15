@@ -29,11 +29,18 @@ a, b = torch.full((B, N), math.radians(179.0)), torch.full((B, N), math.radians(
 tez_val = tez_LPA(a, b); code_val = tcl.phase_aware_loss(packed(a), packed(b)).item()
 check("P1: tez tanimiyla +-179 deg (Delta = 2 deg) ~ 0.0012 rad^2", abs(tez_val - 0.0012) < 5e-5, f"tez {tez_val:.6f}")
 ratio = code_val / tez_val
-check("P1: kodun degeri tez tanimina esit", abs(ratio - 1) < 1e-6, f"kod {code_val:.6f}, oran kod/tez = {ratio:.4f}")
+check("P1 (orijinal tez tanimi, bilgi): kodun degeri tez tanimina esit", abs(ratio - 1) < 1e-6, f"kod {code_val:.6f}, oran kod/tez = {ratio:.4f}")
 yh = torch.randn(B, 2 * N)                                       # olceklenmemis ag ciktisi
 proj_first = tcl.phase_aware_loss(torch.cat([torch.sin(torch.atan2(yh[:, :N], yh[:, N:])), torch.cos(torch.atan2(yh[:, :N], yh[:, N:]))], 1), packed(th)).item()
 raw = tcl.phase_aware_loss(yh, packed(th)).item()
-check("P1: kayip izdusumden (Denklem 4.11) sonra mi hesaplaniyor", abs(raw - proj_first) < 1e-9, f"ham {raw:.4f}, izdusumlu {proj_first:.4f}")
+check("P1 (orijinal tez tanimi, bilgi): kayip izdusumden sonra mi hesaplaniyor", abs(raw - proj_first) < 1e-9, f"ham {raw:.4f}, izdusumlu {proj_first:.4f}")
+# P1 (onerilen tez metni, ek2_celiskiler.md 1(a)): L_PA = (1/(BN)) sum[(s^ - sin th*)^2 + (c^ - cos th*)^2] HAM cikti
+# uzerinde; kodun MSE'si 2BN oge uzerinden ortalandigi icin kod = L_PA / 2 (sabit carpan).
+def tez_LPA_ham(y_raw, th_star):
+    sh, ch = y_raw[:, :N], y_raw[:, N:]
+    return float(((sh - torch.sin(th_star)) ** 2 + (ch - torch.cos(th_star)) ** 2).sum() / (B * N))
+check("P1 (onerilen tez metni): kod = L_PA/2, L_PA ham cikti (s^, c^) uzerinde",
+      abs(tez_LPA_ham(yh, th) / 2 - raw) < 1e-6, f"L_PA {tez_LPA_ham(yh, th):.6f}, kod {raw:.6f}")
 # P2: geri kazanim (rmse_deg icindeki atan2(y[:, :N], y[:, N:])) ve izdusum esdegerligi
 s = torch.rand(B, 1) * 5 + 0.1
 th_code = torch.atan2((s * yh)[:, :N], (s * yh)[:, N:])
